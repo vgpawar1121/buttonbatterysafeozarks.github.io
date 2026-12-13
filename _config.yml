@@ -1,0 +1,9 @@
+remote_theme: pages-themes/architect@v0.2.0
+
+plugins:
+  - jekyll-remote-theme
+
+title: Button Battery Safe Ozarks
+description: Protecting children through button battery injury prevention, community education, and emergency response awareness.
+
+show_downloads: false
