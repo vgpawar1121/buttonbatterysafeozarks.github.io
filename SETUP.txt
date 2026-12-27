@@ -1,1 +1,14 @@
-Upload all HTML files, style.css and .nojekyll to the root of your GitHub Pages repository. Keep README.md. Remove old _config.yml if no longer needed. For hero photo, replace the div with id hero-photo in index.html with <img src="images/family.jpg" alt="Family spending time together at home"> after uploading a licensed image. Add approved Reese photo only after permission. Add actual PDFs and links after review. Form and analytics intentionally disabled pending provider and privacy review. Verify medical and local data before publication.
+Local preview
+Run python -m http.server 8000 --bind 127.0.0.1 in the project folder.
+Open http://127.0.0.1:8000/ so the browser can load the shared SVG artwork.
+No build step is required.
+
+GitHub Pages
+Keep the HTML files, style.css, navigation.js, art/ and fonts/ together at the site root.
+Include the font licenses with the locally hosted Google Fonts files.
+Keep README.md and retain .nojekyll if present.
+
+Before publication
+Verify medical content and local data. Add a Reese photo only with permission.
+Add PDFs and download links after review. Keep the form and analytics disabled
+pending provider and privacy review.

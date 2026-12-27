@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 4 4 0" stroke="#1a365d" stroke-width=".9"/>
+    </pattern>
+    <pattern id="edge" width="3.6" height="4" patternUnits="userSpaceOnUse">
+      <path d="M1 0v4" stroke="#1a365d" stroke-width="1.25"/>
+    </pattern>
+    <linearGradient id="steel">
+      <stop stop-color="#99a6ad"/><stop offset=".23" stop-color="#fffdf9"/>
+      <stop offset=".52" stop-color="#bcc7cf"/><stop offset=".78" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#8899a7"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1=".1" x2="1" y2=".9">
+      <stop stop-color="#cdd5d9"/><stop offset=".29" stop-color="#fffdf9"/>
+      <stop offset=".55" stop-color="#eef0ec"/><stop offset=".83" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#c4cfd4"/>
+    </linearGradient>
+    <path id="rim" d="M-118 0a118 84 0 0 0 236 0v23a118 84 0 0 1-236 0Z"/>
+    <g id="battery" stroke="#1a365d" stroke-width="2.5" fill="none">
+      <use xlink:href="#rim" fill="url(#steel)"/>
+      <use xlink:href="#rim" fill="url(#edge)" stroke-width="1.4"/>
+      <path d="M-118 17a118 84 0 0 0 236 0M-118 7a118 84 0 0 0 236 0" stroke-width="1.2"/>
+      <ellipse rx="118" ry="84" fill="url(#steel)"/>
+      <ellipse rx="113" ry="79.5" stroke-width="1.2"/>
+      <ellipse rx="107" ry="74" fill="url(#face)" stroke-width="1.8"/>
+      <ellipse rx="102" ry="70" stroke-width=".9" stroke-dasharray="1 2"/>
+      <g transform="scale(1 .74)" fill="#1a365d" stroke="none" font-family="Arial,sans-serif" text-anchor="middle">
+        <path d="M-4-68h8v14h14v8H4v14h-8v-14h-14v-8h14Z"/>
+        <text y="6" font-size="32" font-weight="700" letter-spacing="2">CR2032</text>
+        <text y="34" font-size="16" letter-spacing="3">LITHIUM</text>
+        <text y="63" font-size="21" font-weight="bold">3V</text>
+      </g>
+      <path d="M-91-22q11-21 45-33m-39 35q8-17 26-25M91 22q-11 21-45 33m39-35q-8 17-26 25" stroke-width="1"/>
+    </g>
+    <g id="key" stroke="#1a365d" stroke-width="2.5" fill="#fbf7ee" stroke-linejoin="round">
+      <path d="M-34-44q0-20 16-20h38q18 0 20 20v77q0 18-24 32h-27q-23-12-23-30Z" fill="url(#hatch)"/>
+      <path d="M-40-48q0-19 17-19h39q17 0 17 19v78q0 19-24 32h-25q-24-11-24-32Z"/>
+      <rect x="-33" y="-60" width="59" height="95" rx="12" fill="#e1e6e6"/>
+      <path d="M-32-28h57m-57 31h57M-20 42h33L5 52h-17Z"/>
+      <g fill="#fffdf9" stroke-width="2.2">
+        <rect x="-11" y="-46" width="15" height="12" rx="2"/><path d="M-8-46v-4a4.5 4.5 0 0 1 9 0v4"/>
+        <rect x="-11" y="-14" width="15" height="12" rx="2"/><path d="M-8-14v-4a4.5 4.5 0 0 1 9 0"/>
+        <path d="M-17 23v-6l5-1 5-6H3l6 6 2 1v6Z"/><circle cx="-11" cy="23" r="3"/><circle cx="5" cy="23" r="3"/>
+      </g>
+      <path d="M0 48c26 5 23 39-1 40-21 1-27-21-20-30" stroke="#af741c" stroke-width="6" fill="none"/>
+      <path d="M0 48c26 5 23 39-1 40-21 1-27-21-20-30" stroke="#fbf7ee" stroke-width="1.4" fill="none"/>
+    </g>
+    <g id="row" stroke="#1a365d" stroke-width="1.6" fill="#e1e6e6">
+      <rect x="-23" y="-4" width="12" height="8" rx="3"/><rect x="-6" y="-4" width="12" height="8" rx="3"/><rect x="11" y="-4" width="12" height="8" rx="3"/>
+    </g>
+    <g id="remote" stroke="#1a365d" stroke-width="2.5" fill="#fbf7ee" stroke-linecap="round">
+      <rect x="-31" y="-97" width="68" height="204" rx="15" fill="url(#hatch)"/>
+      <rect x="-37" y="-103" width="68" height="204" rx="14"/>
+      <rect x="-32" y="-98" width="58" height="193" rx="10" stroke-width="1.2"/>
+      <circle cx="-19" cy="-84" r="7" fill="#d59d43" stroke-width="1.6"/>
+      <path d="M-19-89v5m-3-2a4 4 0 1 0 6 0M6-86h11m-11 5h11" fill="none" stroke-width="1.6"/>
+      <g transform="translate(-3)">
+        <use xlink:href="#row" y="-64"/><use xlink:href="#row" y="-51"/><use xlink:href="#row" y="-38"/>
+        <circle cy="-4" r="22" fill="#e1e6e6"/><circle cy="-4" r="11" stroke-width="1.8"/>
+        <path d="M-3-20l3-2 3 2m-6 32 3 2 3-2m-19-19-2 3 2 3m32-6 2 3-2 3" stroke-width="1.8" fill="none"/>
+        <rect x="-22" y="27" width="13" height="32" rx="6" stroke-width="1.8"/><rect x="9" y="27" width="13" height="32" rx="6" stroke-width="1.8"/>
+        <path d="M-19 35h7m-3.5-3v6m-3.5 13h7m24-15 3.5-3 3.5 3m-7 14 3.5 3 3.5-3" fill="none" stroke-width="1.6"/>
+        <use xlink:href="#row" y="71"/><use xlink:href="#row" y="84"/>
+      </g>
+    </g>
+    <g id="scale" stroke="#1a365d" fill="#fbf7ee" stroke-width="2.4">
+      <rect x="-86" y="-45" width="172" height="114" rx="21" fill="url(#hatch)"/>
+      <rect x="-86" y="-54" width="172" height="114" rx="20"/>
+      <rect x="-80" y="-49" width="160" height="103" rx="15" stroke-width="1.2"/>
+      <ellipse cy="-9" rx="69" ry="39" fill="url(#hatch)"/>
+      <ellipse cy="-17" rx="69" ry="39" fill="url(#face)"/>
+      <ellipse cy="-17" rx="63" ry="34" stroke-width="1.2"/>
+      <path d="M-51-21q5-13 30-19M51-13q-5 13-30 19" fill="none" stroke-width="1.4"/>
+      <rect x="-26" y="33" width="52" height="17" rx="2" fill="#d9e1df" stroke-width="1.6"/>
+      <text x="0" y="46" font-family="monospace" font-size="13" text-anchor="middle" fill="#1a365d" stroke="none">0.0 g</text>
+      <g stroke-width="1.6"><ellipse cx="-49" cy="41" rx="10" ry="6"/><ellipse cx="49" cy="41" rx="10" ry="6" fill="#d59d43"/></g>
+    </g>
+  </defs>
+  <symbol id="fob" viewBox="-120 -100 240 200"><use xlink:href="#key" transform="rotate(-28)"/></symbol>
+  <symbol id="control" viewBox="-120 -100 240 200"><use xlink:href="#remote" transform="rotate(22) scale(.85)"/></symbol>
+  <symbol id="balance" viewBox="-120 -100 240 200"><use xlink:href="#scale" transform="rotate(-10)"/></symbol>
+  <symbol id="scene" viewBox="0 0 580 500">
+    <g stroke="#c58c35" fill="none">
+      <circle cx="280" cy="245" r="204" stroke-width="1.6" stroke-dasharray="5 6"/>
+      <circle cx="280" cy="245" r="153" opacity=".55"/>
+      <path d="M143 110 213 180M383 224l92-31M234 320l-63 91" stroke-width="1.8"/>
+      <path d="M269 41h22m-11-11v22M65 245h22m-11-11v22m324 154h22m-11-11v22" stroke-width="2"/>
+      <g fill="#c58c35">
+        <circle cx="365" cy="60" r="5"/><circle cx="84" cy="302" r="5"/><circle cx="314" cy="446" r="5"/>
+        <circle cx="184" cy="151" r="5"/><circle cx="422" cy="211" r="5"/><circle cx="203" cy="365" r="5"/>
+      </g>
+    </g>
+    <use xlink:href="#key" transform="translate(110 98) rotate(-32) scale(1.07)"/>
+    <use xlink:href="#remote" transform="translate(491 186) rotate(21) scale(1.09)"/>
+    <use xlink:href="#scale" transform="translate(132 412) rotate(-12)"/>
+    <use xlink:href="#battery" transform="translate(280 237) rotate(-16)"/>
+  </symbol>
+</svg>
