@@ -4,7 +4,8 @@ Open http://127.0.0.1:8000/ so the browser can load the shared SVG artwork.
 No build step is required.
 
 GitHub Pages
-Keep the HTML files, style.css, navigation.js, art/ and fonts/ together at the site root.
+Keep the HTML, CSS and JavaScript files, art/, fonts/, vendor/, downloads/ and design/champion.svg together at the site root.
+See design/README.md for editing and exporting the safety flyer.
 Include the font licenses with the locally hosted Google Fonts files.
 Keep README.md and retain .nojekyll if present.
 

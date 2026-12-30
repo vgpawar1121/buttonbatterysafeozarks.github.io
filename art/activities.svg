@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="home" viewBox="0 0 80 72">
+    <path fill="#fffdf9" d="M10 30v34h48V30L34 9Z"/>
+    <path fill="#f3d498" d="M3 31 34 4l32 27-5 5-27-23L8 36Z"/>
+    <path d="M19 64V41h14v23M40 34h10v10H40Z"/>
+    <circle fill="#d7e7dd" cx="58" cy="51" r="16"/>
+    <path d="m51 51 5 5 10-11"/>
+  </symbol>
+  <symbol id="lock" viewBox="0 0 80 72">
+    <path fill="#e1e6e6" d="M22 34V22a18 18 0 0 1 36 0v12h-8V22a10 10 0 0 0-20 0v12Z"/>
+    <rect fill="#f3d498" x="14" y="30" width="52" height="36" rx="6"/>
+    <path fill="#fffdf9" d="M37 48a5 5 0 1 1 6 0l1 9h-8Z"/>
+    <path d="M21 37v11m0 5v3"/>
+  </symbol>
+  <symbol id="talk" viewBox="0 0 80 72">
+    <path fill="#fffdf9" d="M59 26q0 20-28 20L14 57l3-14C-6 34 1 6 31 6q28 0 28 20Z"/>
+    <path d="M14 22h30m-30 8h19"/>
+    <path fill="#f3d498" d="M33 44c0-23 43-23 43 0q0 9-9 13l3 10-15-7q-22 0-22-16Z"/>
+    <path d="M45 44h1m8 0h1m8 0h1" stroke-width="4"/>
+  </symbol>
+  <symbol id="spot" viewBox="0 0 80 72">
+    <path fill="#f3d498" d="m45 40 6-6 23 23q3 7-6 8Z"/>
+    <circle cx="32" cy="29" r="24" fill="#fffdf9"/>
+    <circle cx="32" cy="29" r="18" fill="#e1e6e6"/>
+    <path d="M26 24c0-10 15-8 12 0-1 4-6 4-6 9m0 6v1"/>
+  </symbol>
+  <symbol id="quiz" viewBox="0 0 80 72">
+    <g transform="rotate(8 40 36)">
+      <rect x="15" y="9" width="50" height="58" rx="5" fill="#fffdf9"/>
+      <rect x="29" y="4" width="22" height="11" rx="3" fill="#f3d498"/>
+      <path d="m22 29 5 5 9-12m6 7h14M23 44l10 10m-10 0 10-10m9 5h14"/>
+    </g>
+  </symbol>
+  <symbol id="poster" viewBox="0 0 80 72">
+    <rect x="9" y="7" width="47" height="58" fill="#fffdf9"/>
+    <path d="M17 16h30m-25 6h20M17 55h18"/>
+    <path fill="#f3d498" d="m32 28 3 6 7 1-5 5 1 7-6-4-7 4 1-7-5-5 7-1Zm10 34 1-12 24-32 8 6-24 32Z"/>
+    <path d="m43 50 8 6m10-30 8 6"/>
+  </symbol>
+  <symbol id="share" viewBox="0 0 80 72">
+    <path fill="#e1e6e6" d="m16 40 9 24q10 4 12-3L27 38Z"/>
+    <path fill="#fffdf9" d="M14 26q24-1 39-17v48Q38 42 14 42Z"/>
+    <rect x="6" y="26" width="15" height="16" rx="4" fill="#f3d498"/>
+    <rect x="49" y="6" width="8" height="55" rx="4" fill="#f3d498"/>
+    <path d="m64 24 8-6m-8 15h11m-11 9 8 6"/>
+  </symbol>
+  <symbol id="school" viewBox="0 0 80 72">
+    <path fill="#d7e7dd" d="M5 9h70v42H5Z"/>
+    <path fill="#fffdf9" d="M11 15h58v30H11Z"/>
+    <path d="M18 32l6 6 12-15m6 6h18m-18 8h12"/>
+    <path fill="#f3d498" d="M9 55h60v7H9Zm7-4v-6h13v6Z"/>
+    <path d="M15 62v6m50-6v6"/>
+  </symbol>
+  <symbol id="thermometer" viewBox="0 0 240 200">
+    <g transform="translate(120 100) rotate(-34)">
+      <path d="M-101-5h43l30-11H87q26 16 0 32H-28L-58 5h-43Z" fill="#fffdf9"/>
+      <rect x="-107" y="-5" width="21" height="10" rx="5" fill="#d8dfe2"/>
+      <rect x="-7" y="-11" width="57" height="22" rx="4" fill="#d7e7dd"/>
+      <circle cx="72" r="7" fill="#f3d498"/>
+      <text x="1" y="6" stroke="none" fill="#1a365d" font-size="15" font-family="monospace">98.6°</text>
+    </g>
+  </symbol>
+  <symbol id="calculator" viewBox="0 0 240 200">
+    <g transform="rotate(12 120 100)">
+      <rect x="68" y="26" width="104" height="148" rx="12" fill="#e1e6e6"/>
+      <rect x="78" y="38" width="84" height="30" rx="3" fill="#fffdf9"/>
+      <path d="M144 46h9v14h-9Z"/>
+      <path d="M82 85h75M82 105h75M82 125h75M82 145h75" stroke-width="12" stroke-dasharray="1 23"/>
+      <rect x="148" y="119" width="13" height="34" rx="4" fill="#f3d498"/>
+    </g>
+  </symbol>
+  <symbol id="card" viewBox="0 0 240 200">
+    <path fill="#fffdf9" d="M30 46l77 21 79-19v115l-79 20-77-22Z"/>
+    <path d="M107 67v116M50 81l40 10m-40 4 31 8m-31 6 40 10"/>
+    <path d="M152 146c-44-36-13-61 0-39 13-28 46-12 0 39Z" fill="#f3d498"/>
+    <path d="M114 39V15l30-7v25m-30-8 30-7m54 71V58l13 8"/>
+    <g fill="#1a365d"><ellipse cx="107" cy="40" rx="7" ry="5"/><ellipse cx="137" cy="34" rx="7" ry="5"/><ellipse cx="191" cy="90" rx="7" ry="5"/></g>
+  </symbol>
+  <symbol id="watch" viewBox="0 0 240 200">
+    <g transform="rotate(21 120 100)">
+      <rect x="94" y="12" width="52" height="176" rx="8" fill="#e1e6e6"/>
+      <path d="M100 22h40m-40 7h40m-20 128v2m0 9v2m50-75h6v11h-6"/>
+      <circle cx="120" cy="100" r="50" fill="#f3d498"/>
+      <circle cx="120" cy="100" r="43" fill="#fffdf9"/>
+      <path d="M120 64v6m0 60v6m-36-36h6m60 0h6m-52-14 16 14 19-23"/>
+    </g>
+  </symbol>
+  <symbol id="candle" viewBox="0 0 240 200">
+    <path d="M67 73v91c0 24 106 24 106 0V73Z" fill="#fffdf9"/>
+    <ellipse cx="120" cy="73" rx="53" ry="15" fill="#e1e6e6"/>
+    <path fill="#f3d498" d="M112 73q-24-20 12-57c-5 24 30 37 4 57Z"/>
+    <path d="M80 98v56m8-51v35m-1-98-10-7m74 6 10-7m-47 136h12"/>
+  </symbol>
+  <symbol id="notebook" viewBox="0 0 240 200">
+    <g transform="rotate(-14 120 100)">
+      <rect x="63" y="30" width="118" height="146" rx="7" fill="#fffdf9"/>
+      <rect x="60" y="23" width="118" height="146" rx="7" fill="#f3d498"/>
+      <rect x="89" y="51" width="70" height="34" rx="2" fill="#fffdf9"/>
+      <path d="M98 63h50m-50 10h31M76 23v146M58 40h9m-9 18h9m-9 18h9m-9 18h9m-9 18h9m-9 18h9m-9 18h9" stroke-width="3"/>
+    </g>
+  </symbol>
+  <symbol id="spoon" viewBox="0 0 240 200">
+    <g transform="translate(120 100) rotate(48)">
+      <path d="M-6-22c-43-26-25-84 6-84s49 58 6 84l4 117q-10 16-20 0Z" fill="#efcf96"/>
+      <ellipse cy="-64" rx="20" ry="29" fill="#e4b56c"/>
+      <path d="M-1-16v74m3 8v19m-16-147q0-17 10-20" stroke-width="1.4"/>
+    </g>
+  </symbol>
+  <symbol id="pillow" viewBox="0 0 240 200">
+    <g transform="rotate(-12 120 100)">
+      <path d="M38 75q-22-47 22-27 61-16 117 0 41-20 24 26 8 24 0 53 15 43-24 24-61 15-117 0-44 20-22-24-9-26 0-52Z" fill="#e1e6e6"/>
+      <path d="m44 59 20 14m130-14-16 17m-135 64 18-17m134 17-18-15m-109 18q57 11 99 0M69 56q57-10 98 0"/>
+    </g>
+  </symbol>
+  <symbol id="pencil" viewBox="0 0 240 200">
+    <g transform="translate(120 100) rotate(-38)">
+      <path d="M-110 0l33-13H89q15 13 0 26H-77Z" fill="#fffdf9"/>
+      <path d="M-77-13H75v26H-77l5-6-5-7 5-7Z" fill="#f3d498"/>
+      <path d="M-72-7H65M-72 7H65M63-13v26m5-26v26"/>
+      <path d="M-110 0l13-5V5Z" fill="#1a365d"/>
+    </g>
+  </symbol>
+</svg>

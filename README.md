@@ -24,6 +24,7 @@ Inspired by physician-mentored research on AI-generated medical information abou
 | --- | --- |
 | Home | Introduction, key safety facts, and Remembering Reese |
 | Safety & Prevention | Household hazards and practical prevention strategies |
+| Activities & Challenges | Nine family and classroom activities, a picture game, a quiz and a printable certificate |
 | Emergency Guidance | Recognition and emergency response information |
 | Educational Resources | Downloadable flyers, brochures, and safety materials |
 | Get Involved | Community outreach and partnership opportunities |

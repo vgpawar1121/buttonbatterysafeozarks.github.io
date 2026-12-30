@@ -76,7 +76,7 @@ header { background: var(--white); }
   display: flex;
   align-items: center;
 }
-.masthead { justify-content: space-between; gap: 1rem; min-height: 5rem; padding-block: .8rem; }
+.masthead { justify-content: space-between; gap: 1rem; min-height: 5rem; padding-block: .8rem; flex-wrap: wrap; }
 .brand {
   color: var(--navy);
   gap: .6rem;
@@ -86,6 +86,7 @@ header { background: var(--white); }
 }
 .brand img { flex: none; }
 nav { gap: clamp(.9rem, 2.2vw, 2.4rem); }
+header nav { gap: clamp(.8rem, 1.5vw, 1.65rem); flex-wrap: wrap; }
 nav a, button {
   text-decoration: none;
   color: var(--navy);
@@ -232,6 +233,8 @@ figcaption, .library strong { font: 600 1.55rem/1.2 var(--serif); letter-spacing
   flex: none;
 }
 .library span { margin-left: auto; color: var(--slate); font-size: .9rem; }
+.library .button { gap: .6rem; }
+.library .button span { color: inherit; font-size: 1.2rem; }
 .links { margin-top: 1.5rem; }
 .links a { font-weight: 600; justify-content: space-between; text-decoration: none; }
 .links a:hover { text-decoration: underline; }
@@ -246,9 +249,16 @@ footer p { font-size: .92rem; margin-top: .65rem; color: var(--slate); }
 footer .note { max-width: none; width: 100%; padding-top: 1.4rem; border-top: 1px solid var(--rule); }
 footer nav { flex-wrap: wrap; gap: 0 1.4rem; }
 
+@media (max-width: 82rem) {
+  .masthead { gap: .45rem; }
+  header nav { width: 100%; justify-content: space-between; gap: .4rem 1rem; }
+}
+@media (max-width: 52rem) {
+  header nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 .6rem; }
+  header nav a { display: grid; place-items: center; text-align: center; min-height: 44px; padding: .35rem; }
+  header nav a:last-child { padding: .35rem; }
+}
 @media (max-width: 1050px) {
-  .masthead { flex-wrap: wrap; }
-  header nav { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; }
   .alert { font-size: .8rem; gap: 1rem; }
   .wrap { width: 91%; }
   .hero .button { padding: .8rem; font-size: .9rem; gap: .6rem; }
@@ -270,8 +280,9 @@ footer nav { flex-wrap: wrap; gap: 0 1.4rem; }
   .brand img { width: 36px; height: 36px; }
   .masthead { min-height: 4.25rem; gap: .5rem; }
   button { padding: .8rem .9rem; }
-  header nav { display: grid; grid-template-columns: 1fr 1fr; }
-  header nav a:last-child { grid-column: 1 / -1; text-align: center; }
+  .masthead .brand { max-width: none; margin-inline: auto; }
+  header nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  header nav a { font-size: .86rem; }
   .alert { padding-inline: .4rem; }
   .alert div { gap: .55rem; }
   .alert a { gap: .25rem; }
@@ -287,11 +298,15 @@ footer nav { flex-wrap: wrap; gap: 0 1.4rem; }
   figure .drawing { width: 35%; margin: 0; flex: none; }
   .library li { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; }
   .library li::before { grid-row: span 2; }
+  .library .flyer .button { grid-column: 2; justify-self: start; margin-top: .5rem; }
   .library span { margin-left: 0; }
   .call { padding-inline: .55rem; }
   footer .note { margin-top: 0; }
 }
 @media (max-width: 460px) {
+  .hero { --hero-space: 1.7rem; }
+  .hero .actions { margin-top: 1.2rem; }
+  .hero .lead { margin-top: 1rem; }
   .actions .button { width: 100%; }
   .hero h1 { font-size: clamp(2.1rem, 13vw, 3.65rem); }
   .call { width: 100%; }

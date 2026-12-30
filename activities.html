@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Take the Button Battery Safety Challenge with nine family activities, a picture game, a quiz and a printable certificate.">
+  <title>Activities &amp; Challenges | Button Battery Safe Ozarks</title>
+  <link rel="icon" href="art/ozarks.svg">
+  <link rel="preload" href="fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="activities.css">
+  <script src="activities.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="index.html"><img src="art/ozarks.svg" width="44" height="44" alt="">Button Battery Safe Ozarks</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="prevention.html">Prevention</a>
+        <a href="activities.html" aria-current="page">Activities &amp; Challenges</a>
+        <a href="resources.html">Resources</a>
+        <a href="get-involved.html">Get involved</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency guidance</a>
+      </nav>
+    </div>
+  </header>
+  <aside class="alert" aria-label="Emergency help">
+    <strong>Suspect ingestion? Seek emergency medical care immediately.</strong>
+    <div>
+      <a href="emergency.html">Emergency guidance</a>
+      <a href="tel:18002221222"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3H4q-2 0-1 5 3 11 14 13 4 1 4-2v-4l-5-2-2 2q-4-2-5-5l2-2Z"/></svg> Poison Control</a>
+    </div>
+  </aside>
+  <main class="wrap activities" id="main">
+    <div class="challenge-intro">
+      <div>
+        <p class="label">Activities &amp; Challenges</p>
+        <h1>Take the Button Battery Safety Challenge!</h1>
+        <p class="lead">Small actions can protect children’s lives. Complete these activities to make your home, school, and community safer.</p>
+      </div>
+      <div class="mascot">
+        <svg viewBox="0 0 360 320" aria-hidden="true">
+          <circle cx="180" cy="157" r="135" fill="#f6ebd2"/>
+          <circle cx="180" cy="157" r="151" stroke-dasharray="4 6" fill="none" stroke="#c58c35" stroke-width="1.5"/>
+          <path d="M45 54v28m-14-14h28m225-45v20m-10-10h20m17 166v30m-15-15h30M60 253v18m-9-9h18" stroke="#b77e23" stroke-width="3"/>
+          <g fill="#b77e23"><circle cx="17" cy="118" r="4"/><circle cx="280" cy="270" r="5"/><circle cx="100" cy="28" r="4"/></g>
+        </svg>
+        <img src="art/turtle.svg" alt="A waving Ozarks box turtle superhero" width="360" height="320">
+      </div>
+    </div>
+    <div class="tracker" hidden>
+      <div class="meter-row">
+        <strong id="count" aria-live="polite">0 of 9 activities completed</strong>
+        <button type="button" id="reset" class="link-button" data-open="reset" disabled>Reset progress</button>
+      </div>
+      <progress max="9" value="0" aria-labelledby="count"></progress>
+      <div class="meter-row">
+        <span id="storage">Progress is saved in this browser.</span>
+        <a href="#champion" id="reward">See the champion certificate ↓</a>
+      </div>
+    </div>
+    <noscript><p>Turn on JavaScript to complete the household checklist, play, track progress and earn a certificate.</p></noscript>
+    <p class="safety"><strong>Grown-ups handle all safety checks.</strong> Children use pictures and paper only. Never ask children to look for batteries, open battery covers or handle batteries. <a href="prevention.html">Read the prevention guide</a>.</p>
+    <section class="group home" aria-labelledby="home-heading">
+      <h2 id="home-heading">Safety Starts at Home</h2>
+      <div class="cards">
+        <article id="household-checklist">
+          <div class="card-top">
+            <svg class="ink" viewBox="0 0 80 72" aria-hidden="true"><use href="art/activities.svg#home"/></svg>
+            <span class="label">01 / 09</span>
+          </div>
+          <h3>Household Safety Check</h3>
+          <p class="meta">Easy · 10 min · Adult-led</p>
+          <p>Check household devices for button battery risks. Complete all six steps online to unlock a printable checklist.</p>
+          <button type="button" class="task-action" id="open-home" data-open="home" aria-haspopup="dialog" hidden>Start safety checklist →</button>
+          <label class="check" hidden><input type="checkbox" value="home" aria-label="Household Safety Check complete" disabled> <span>0 of 6 steps completed</span></label>
+        </article>
+        <article>
+          <div class="card-top">
+            <svg class="ink" viewBox="0 0 80 72" aria-hidden="true"><use href="art/activities.svg#lock"/></svg>
+            <span class="label">02 / 09</span>
+          </div>
+          <h3>Secure and Store</h3>
+          <p class="meta">Easy · 5–10 min · Adult-led</p>
+          <p>An adult checks that battery covers are secure and stores spare and used batteries out of children’s sight and reach.</p>
+          <a class="task-action" href="prevention.html">See prevention tips →</a>
+          <label class="check" hidden><input type="checkbox" value="lock" aria-label="Secure and Store complete" disabled> <span>Mark as complete</span></label>
+        </article>
+        <article>
+          <div class="card-top">
+            <svg class="ink" viewBox="0 0 80 72" aria-hidden="true"><use href="art/activities.svg#talk"/></svg>
+            <span class="label">03 / 09</span>
+          </div>
+          <h3>Family Safety Talk</h3>
+          <p class="meta">Easy · 5 min</p>
+          <p>Look at pictures together. Which devices might use small batteries? Practice what to say if you see a loose one.</p>
+          <button type="button" class="task-action" data-open="talk" hidden>Start a conversation →</button>
+          <label class="check" hidden><input type="checkbox" value="talk" aria-label="Family Safety Talk complete" disabled> <span>Mark as complete</span></label>
+        </article>
+      </div>
+    </section>
+    <section class="group play" aria-labelledby="play-heading">
+      <h2 id="play-heading">Play and Learn</h2>
+      <div class="cards">
+        <article>
+          <div class="card-top">
+            <svg class="ink" viewBox="0 0 80 72" aria-hidden="true"><use href="art/activities.svg#spot"/></svg>
+            <span class="label">04 / 09</span>
+          </div>
+          <h3>Spot the Battery</h3>
+          <p class="meta">Easy · 5 min</p>
+          <p>Which of these 12 pictured objects might use a button battery? Make a guess and find out.</p>
+          <button type="button" class="task-action" data-open="game" hidden>Play the picture game →</button>
+          <label class="check" hidden><input type="checkbox" value="spot" aria-label="Spot the Battery complete" data-auto disabled> <span>Complete by playing</span></label>
+        </article>
+        <article>
+          <div class="card-top">
+            <img src="art/turtle.svg" alt="" width="72" height="64">
+            <span class="label">05 / 09</span>
+          </div>
+          <h3>Color a Safety Superhero</h3>
+          <p class="meta">Easy · 10–15 min</p>
+          <p>Give our Ozarks box turtle a colorful cape. Read the three safety messages together. For ages 3–7.</p>
+          <a class="task-action" href="downloads/coloring-sheet.pdf" download>Coloring sheet <span>PDF ↓</span></a>
+          <label class="check" hidden><input type="checkbox" value="color" aria-label="Color a Safety Superhero complete" disabled> <span>Mark as complete</span></label>
+        </article>
+        <article>
+          <div class="card-top">
+            <svg class="ink" viewBox="0 0 80 72" aria-hidden="true"><use href="art/activities.svg#quiz"/></svg>
+            <span class="label">06 / 09</span>
+          </div>
+          <h3>Test Your Safety Knowledge</h3>
+          <p class="meta">Medium · 5 min</p>
+          <p>Try six true-or-false questions together. Learn why each answer matters as you go.</p>
+          <button type="button" class="task-action" data-open="quiz" hidden>Take the quiz →</button>
+          <label class="check" hidden><input type="checkbox" value="quiz" aria-label="Test Your Safety Knowledge complete" data-auto disabled> <span>Complete by playing</span></label>
+        </article>
+      </div>
+    </section>
+    <section class="group community" aria-labelledby="community-heading">
+      <h2 id="community-heading">Make Your Community Safer</h2>
+      <div class="cards">
+        <article>
+          <div class="card-top">
+            <svg class="ink" viewBox="0 0 80 72" aria-hidden="true"><use href="art/activities.svg#poster"/></svg>
+            <span class="label">07 / 09</span>
+          </div>
+          <h3>Create a Safety Poster</h3>
+          <p class="meta">Medium · 15–20 min</p>
+          <p>Draw a safety message on paper. Ask permission to display your finished poster at school or the library.</p>
+          <a class="task-action" href="downloads/safety-poster.pdf" download>Poster template <span>PDF ↓</span></a>
+          <label class="check" hidden><input type="checkbox" value="poster" aria-label="Create a Safety Poster complete" disabled> <span>Mark as complete</span></label>
+        </article>
+        <article>
+          <div class="card-top">
+            <svg class="ink" viewBox="0 0 80 72" aria-hidden="true"><use href="art/activities.svg#share"/></svg>
+            <span class="label">08 / 09</span>
+          </div>
+          <h3>Share Three Safety Facts</h3>
+          <p class="meta">Easy · 5 min</p>
+          <p>Choose a friend, teacher or family member. Teach them three things you’ve learned about button batteries.</p>
+          <button type="button" class="task-action" data-open="share" hidden>Read the three facts →</button>
+          <label class="check" hidden><input type="checkbox" value="share" aria-label="Share Three Safety Facts complete" disabled> <span>Mark as complete</span></label>
+        </article>
+        <article>
+          <div class="card-top">
+            <svg class="ink" viewBox="0 0 80 72" aria-hidden="true"><use href="art/activities.svg#school"/></svg>
+            <span class="label">09 / 09</span>
+          </div>
+          <h3>Classroom Safety Check</h3>
+          <p class="meta">Medium · 15 min · Adult-led</p>
+          <p>A teacher or caregiver checks a classroom or childcare space. At home, an adult can check a learning or play area.</p>
+          <a class="task-action" href="downloads/classroom-checklist.pdf" download>Classroom checklist <span>PDF ↓</span></a>
+          <label class="check" hidden><input type="checkbox" value="school" aria-label="Classroom Safety Check complete" disabled> <span>Mark as complete</span></label>
+        </article>
+      </div>
+    </section>
+    <section id="champion" aria-labelledby="award-title">
+      <div class="preview">
+        <img src="design/champion.svg" alt="Preview of the Button Battery Safety Champion Certificate" width="792" height="612">
+      </div>
+      <div>
+        <p class="label">Your certificate</p>
+        <h2 id="award-title">Button Battery Safety Champion</h2>
+        <p id="locked">Complete all nine activities to unlock your printable certificate.</p>
+        <div id="unlocked" hidden>
+          <p>Thank you for making child safety a priority.</p>
+          <label for="name">Name on certificate (optional)</label>
+          <input id="name" type="text" autocomplete="off" spellcheck="false" maxlength="60" aria-describedby="local-name">
+          <p id="local-name" class="note">Your name stays on this device. Leave it blank to write by hand.</p>
+          <button type="button" class="button" id="download">Download My Certificate</button>
+          <p role="status" class="note" id="result"></p>
+          <a id="blank" href="downloads/champion.pdf" download hidden>Download a blank certificate</a>
+        </div>
+      </div>
+    </section>
+    <p class="note sources">For adults · Learn more from the <a href="https://www.healthychildren.org/English/safety-prevention/at-home/Pages/what-parents-need-to-know-about-button-and-lithium-coin-batteries.aspx">American Academy of Pediatrics</a>, the <a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center">U.S. Consumer Product Safety Commission</a> and the <a href="https://www.poison.org/battery/tips">National Capital Poison Center</a>.</p>
+  </main>
+  <dialog aria-labelledby="dialog-title">
+    <div class="meter-row">
+      <p class="label" id="step">Activities &amp; Challenges</p>
+      <button class="link-button" id="close" type="button">Close ×</button>
+    </div>
+    <h2 id="dialog-title" tabindex="-1"></h2>
+    <div id="home-panel" hidden>
+      <p>Complete each step to help make your home safer for children. Keep children away during checks. Use product labels or manuals to identify devices.</p>
+      <p id="home-count" role="status"></p>
+      <progress id="home-progress" max="6" value="0" aria-labelledby="home-count"></progress>
+      <fieldset>
+        <legend class="label">Check each step</legend>
+        <label><input type="checkbox" value="home-devices"><span>Identify remotes, key fobs, thermometers and electronic toys that may use button batteries.</span></label>
+        <label><input type="checkbox" value="home-other"><span>Check other devices, including kitchen scales, watches and flameless candles.</span></label>
+        <label><input type="checkbox" value="home-covers"><span>Check that each battery cover is intact and secured with its screw or safety latch.</span></label>
+        <label><input type="checkbox" value="home-damage"><span>Keep damaged or unsecured devices away from children until safely fixed.</span></label>
+        <label><input type="checkbox" value="home-storage"><span>Store spare and used batteries securely, out of children’s sight and reach.</span></label>
+        <label><input type="checkbox" value="home-share"><span>Share these steps with everyone who cares for children in your home.</span></label>
+      </fieldset>
+      <div id="home-print" hidden>
+        <h3 id="home-complete" tabindex="-1">Household Safety Check Complete!</h3>
+        <p>Thank you for taking steps to make your home safer for children.</p>
+        <a href="downloads/home-checklist.pdf" class="button" download aria-describedby="print-note">Download printable checklist ↓</a>
+        <p class="note" id="print-note">Would you like a printed copy? Download this checklist to keep at home, share with caregivers, or use during future safety checks.</p>
+      </div>
+      <button type="button" class="link-button" id="home-back">Back to activities →</button>
+    </div>
+    <div id="talk" hidden>
+      <p>Use the pictures in the <a href="prevention.html">prevention guide</a>. Leave real devices and batteries alone.</p>
+      <ol>
+        <li>Which devices in the pictures have you seen before?</li>
+        <li>What would you do if you saw a loose battery? Say it together. “Stop! Don’t touch! Tell a grown-up!”</li>
+        <li>Who could you tell at home and at school? Practice saying, “I saw a battery. Can you help?”</li>
+      </ol>
+    </div>
+    <div id="share" hidden>
+      <ol>
+        <li>Button batteries can power everyday things like key fobs and musical cards.</li>
+        <li>Even a used battery can hurt someone. Leave it alone and tell a grown-up.</li>
+        <li>If someone may have swallowed a battery, get emergency medical care immediately. Don’t wait for symptoms.</li>
+      </ol>
+    </div>
+    <div id="reset-panel" hidden>
+      <p>This clears all activity progress, including your household checklist steps, and locks the certificate again. Downloaded files will stay on your device.</p>
+      <div class="actions">
+        <button type="button" class="button secondary" id="keep">Keep progress</button>
+        <button type="button" class="button" id="confirm">Reset progress</button>
+      </div>
+    </div>
+    <div id="round" hidden>
+      <div id="picture">
+        <svg class="ink" viewBox="0 0 240 200" aria-hidden="true"><use/></svg>
+        <p id="object"></p>
+        <p class="note">Battery types vary by product. Use only these pictures.</p>
+      </div>
+      <div class="actions" id="choices">
+        <button type="button" class="button secondary"></button>
+        <button type="button" class="button secondary"></button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <div class="actions" id="advance" hidden>
+        <button type="button" class="button" id="next"></button>
+        <button type="button" class="button secondary" id="finish">Back to activities</button>
+      </div>
+    </div>
+    <p class="note" id="help"><a href="emergency.html">Emergency guidance</a> · <a href="tel:18002221222">Poison Control</a></p>
+  </dialog>
+  <footer>
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><img src="art/ozarks.svg" width="44" height="44" alt="">Button Battery Safe Ozarks</a>
+        <p>Springfield &amp; Southwest Missouri</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="prevention.html">Prevention</a>
+        <a href="activities.html">Activities &amp; Challenges</a>
+        <a href="resources.html">Trusted resources</a>
+        <a href="get-involved.html">Get involved</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+      <p class="note">Educational information only; not a substitute for medical care. Medical review pending.</p>
+    </div>
+  </footer>
+</body>
+</html>
