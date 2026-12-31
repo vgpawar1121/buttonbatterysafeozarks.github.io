@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 612 792" font-family="Inter, Arial, sans-serif" font-size="13" fill="#172033" lang="en">
+  <title>Button Battery Safety | Button Battery Safe Ozarks</title>
+  <style>
+    @font-face { font-family: "Source Serif 4"; src: url("../fonts/sourceserif4.woff2"); font-weight: 500 700; }
+    @font-face { font-family: Inter; src: url("../fonts/inter.woff2"); font-weight: 400 800; }
+    .serif { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; fill: #1a365d; }
+    .tag { font-size: 11px; letter-spacing: 1.7px; font-weight: 700; fill: #741b47; }
+  </style>
+  <g id="heading">
+    <text class="serif" font-size="18" x="38" y="54">Button Battery Safe Ozarks</text>
+    <text class="tag" x="574" y="52" text-anchor="end">MY POSTER</text>
+    <path stroke="#b77e23" stroke-width="2" d="M38 68H574"/>
+    <text class="serif" x="38" y="113" font-size="35">Button Battery Safety</text>
+  </g>
+  <text x="38" y="147">See a loose battery? Stop! Don’t touch! Tell a grown-up!</text>
+  <rect x="38" y="174" width="536" height="373" fill="none" stroke="#1a365d" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <text x="306" y="203" text-anchor="middle" fill="#556171">Draw your safety superhero here.</text>
+  <text x="38" y="584" class="serif" font-size="20">My safety message</text>
+  <path d="M38 619H574" stroke="#556171"/>
+  <text x="38" y="654" font-size="12">Use only pictures and paper. Ask permission before displaying your poster.</text>
+  <g id="help">
+    <path stroke="#1a365d" stroke-width="2" d="M38 688H574"/>
+    <text x="38" y="712" font-weight="700" fill="#741b47">Suspect a swallowed battery? Get emergency medical care immediately.</text>
+    <text x="38" y="735">Do not wait for symptoms. US Poison Control: 1-800-222-1222</text>
+    <text x="38" y="754" font-size="10.5">Educational information only.</text>
+  </g>
+</svg>

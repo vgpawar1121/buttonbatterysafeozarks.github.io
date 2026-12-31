@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="11in" height="8.5in" viewBox="0 0 792 612" font-family="Inter, Arial, sans-serif" font-size="13" fill="#172033" lang="en">
+  <title>Button Battery Safety Champion Certificate | Button Battery Safe Ozarks</title>
+  <style>
+    @font-face { font-family: "Source Serif 4"; src: url("../fonts/sourceserif4.woff2"); font-weight: 500 700; }
+    @font-face { font-family: Inter; src: url("../fonts/inter.woff2"); font-weight: 400 800; }
+    .serif { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; fill: #1a365d; }
+    .tag { font-size: 11px; letter-spacing: 1.7px; font-weight: 700; fill: #741b47; }
+  </style>
+  <rect x="38" y="38" width="716" height="536" fill="white" stroke="#1a365d" stroke-width="3"/>
+  <rect x="46" y="46" width="700" height="520" fill="none" stroke="#b77e23" stroke-width="1.5"/>
+  <g stroke="#b77e23" stroke-width="2" fill="none">
+    <path d="M80 66v28M66 80h28m618-14v28m-14-14h28M80 518v28m-14-14h28m618-14v28m-14-14h28"/>
+    <path d="M197 150h98m202 0h98" stroke-dasharray="4 4"/>
+  </g>
+  <circle cx="396" cy="143" r="67" fill="#f6ebd2"/>
+  <svg x="322" y="78" width="148" height="132" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" fill="#94c6aa" stroke="#1a365d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>A box turtle superhero waving hello in a cape and a mountain crest</title>
+  <g id="cape" fill="#a64c66">
+    <path d="M152 143C98 136 49 158 10 227q39-15 50 12c18-17 48-8 54 14l52-44Z"/>
+    <path d="M60 239q25-47 67-69M30 213q28-28 50-35" fill="none" stroke-width="3"/>
+  </g>
+  <g id="shell">
+    <ellipse cx="154" cy="196" rx="72" ry="79" fill="#508975"/>
+    <path d="M120 127l-4 35-30 18m30-18 15 35-21 29-24-8m24 8 7 35" fill="none"/>
+    <path d="M100 180l10-6 9 21-13 18-11-3zm-4-16 9-14-1 10z" fill="#f4c669" stroke="none"/>
+  </g>
+  <g id="boots">
+    <path d="M144 232l-13 39c-37 1-47 32-22 33h49l16-54zm51 16 16 56h45c22-1 21-27-13-33l-12-42Z"/>
+    <path d="M108 302q-2-11 8-16m6 16q0-8 7-11m121 12q2-11-8-16m-6 16q0-8-7-11" fill="none" stroke-width="3"/>
+  </g>
+  <path id="arm" d="M147 149c-38-8-69 19-65 48q4 19 38 25l7-23-17-9q6-14 31-11Z"/>
+  <g id="wave">
+    <path d="M222 155q30 11 48-18l28 17q-12 49-79 39Z"/>
+    <path d="M274 148c-23-16-29-40-15-42 5-1 9 3 16 9l-6-31c-2-15 14-19 18-5l6 20 5-30c3-15 20-12 18 3l-3 31 13-19c10-12 23-1 15 12l-15 28c-8 24-26 42-52 24Z"/>
+    <path d="M279 115q15 2 17 16m-22 11q11 10 25 8" fill="none" stroke-width="3"/>
+  </g>
+  <ellipse cx="182" cy="196" rx="64" ry="77" fill="#f6d58d"/>
+  <path d="M121 214q57 24 121 0m-107 31q41 18 94 0m-46-18v42" fill="none" stroke-width="3"/>
+  <path d="M134 209c-11 1-11 23-20 20-10-2-9-13-5-22-7 10-17 0-10-11 6-12 28-16 35 13Z"/>
+  <path d="M123 130q46 20 114-4l9 23q-66 35-125-1Z" fill="#a64c66"/>
+  <g id="crest">
+    <path d="M183 151q15 12 38 12c-1 34-12 47-38 58-25-11-37-25-38-58q19 0 38-12Z" fill="#fffdf9"/>
+    <path d="M151 188l18-16 20 19 12-12 13 10m-52 10q18 5 41 0" fill="none" stroke-width="3"/>
+    <circle cx="192" cy="173" r="5" fill="#f3bd59" stroke-width="2"/>
+  </g>
+  <g id="face">
+    <path d="M103 87C97 36 132 13 179 13c51 0 80 29 77 69 23 21-3 66-74 66-66 0-104-35-79-61Z"/>
+    <path d="M100 101q15-19 41 0 37-13 74-1 27-15 44 0c4 26-34 48-77 48-46 0-84-23-82-47Z" fill="#f9e6b0" stroke-width="2.5"/>
+    <path d="M130 48q9-10 21-6m51 1q12-4 21 5" fill="none" stroke-width="3"/>
+    <g fill="#1a365d" stroke="none">
+      <ellipse cx="144" cy="75" rx="11" ry="16"/><ellipse cx="212" cy="75" rx="11" ry="16"/>
+      <circle cx="171" cy="96" r="2.3"/><circle cx="185" cy="96" r="2.3"/>
+    </g>
+    <g fill="white" stroke="none"><circle cx="147" cy="69" r="4"/><circle cx="215" cy="69" r="4"/></g>
+    <path d="M141 111q38 24 74-1m-78 3 6-5m68-1 6 5" fill="none"/>
+    <g fill="#f3bd59" stroke-width="1.7">
+      <path d="M167 27q11-7 22 0l-11 12Z"/>
+      <ellipse cx="120" cy="78" rx="5" ry="8"/><circle cx="127" cy="91" r="3"/>
+      <ellipse cx="235" cy="78" rx="5" ry="8"/><circle cx="229" cy="91" r="3"/>
+    </g>
+  </g>
+</svg>
+  <g text-anchor="middle">
+    <text x="396" y="239" class="tag">CERTIFICATE OF COMPLETION</text>
+    <text x="396" y="284" class="serif" font-size="39">Button Battery Safety Champion</text>
+    <text x="396" y="320" font-size="15">Presented to</text>
+    <path id="name-line" d="M109 392H683" stroke="#b77e23" stroke-width="1.5"/>
+    <text x="396" y="431" font-size="16">for completing all nine activities in the Button Battery Safety Challenge.</text>
+    <text x="396" y="461" font-size="16">Thank you for making child safety a priority.</text>
+    <text x="396" y="516" class="serif" font-size="22">Button Battery Safe Ozarks</text>
+    <text x="396" y="539" font-size="12">Springfield &amp; Southwest Missouri</text>
+  </g>
+</svg>

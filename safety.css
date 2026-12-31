@@ -1,0 +1,96 @@
+/* One labeled illustration. Use the same art at every width. */
+.household {
+  display: block;
+  text-align: center;
+  padding: 0;
+  border: 0;
+  margin: 1.6rem auto 0;
+  max-width: 63rem;
+}
+.household ul {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: .9rem 0;
+  list-style: none;
+  padding: 0;
+}
+.household li {
+  grid-column: span 2;
+  font: 600 1.13rem/1.25 var(--serif);
+  color: var(--navy);
+  text-wrap: balance;
+}
+.household .card { grid-column: 2 / span 2; }
+.household svg {
+  display: block;
+  width: 100%;
+  height: clamp(6.4rem, 9.5vw, 7.8rem);
+  max-width: none;
+  margin: 0 auto .35rem;
+  fill: none;
+  stroke: var(--navy);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.household .watch svg, .household .fob svg { transform: scale(.8); transform-origin: center 80%; }
+.household .candle svg { transform: scale(.88); transform-origin: center 75%; }
+.household .bathroom svg { transform: scale(1.12); transform-origin: center 80%; }
+.household .thermometer svg { transform: rotate(8deg); }
+
+.prevention h3, .emergency h3 {
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  margin-top: 2rem;
+}
+.reminder {
+  max-width: 78ch;
+  color: var(--wine);
+  border-left: 3px solid var(--gold);
+  margin-top: 1.5rem;
+  padding: .6rem 0 .6rem 1.1rem;
+}
+.prevention .links, .emergency .links { margin-top: .25rem; }
+.precautions { margin-top: 1rem; max-width: 70ch; padding-left: 1.4rem; }
+.precautions li + li { margin-top: .65rem; }
+.precautions li::marker { color: var(--wine); }
+.precautions a { font-weight: 650; white-space: nowrap; }
+.honey {
+  display: grid;
+  grid-template-columns: 1fr minmax(12rem, 30%);
+  gap: 1.5rem;
+  align-items: center;
+  background: var(--white);
+  border-block: 2px solid var(--gold);
+  margin-top: 2rem;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.honey img { grid-area: 1 / 2; width: 100%; max-width: 20rem; height: auto; justify-self: center; }
+.honey h3 { margin-top: 0; }
+.dose { color: var(--navy); font-size: clamp(1.1rem, 1.6vw, 1.32rem); line-height: 1.5; }
+.warning { color: var(--red); }
+.danger video {
+  display: block;
+  width: min(100%, 42rem);
+  height: auto;
+  border-radius: 12px;
+  margin: 2rem auto 0;
+}
+.danger p, .danger details { max-width: 74ch; }
+.danger details { margin-top: 1rem; }
+.danger summary { cursor: pointer; font-weight: 650; color: var(--navy); padding-block: .7rem; }
+.danger details > a { display: inline-block; margin-top: 1rem; }
+
+@media (max-width: 53rem) {
+  .household { max-width: 37rem; }
+  .household ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem .45rem; }
+  .household li, .household .card { grid-column: auto; font-size: clamp(.9rem, 2.7vw, 1.1rem); }
+  .household svg { height: clamp(4.5rem, 17vw, 6.2rem); }
+}
+@media (max-width: 40rem) {
+  .honey { grid-template-columns: 1fr; gap: .75rem; }
+  .honey img { grid-area: auto; max-width: 11rem; }
+}
+@media (max-width: 25rem) {
+  .household ul { grid-template-columns: 1fr 1.18fr 1fr; column-gap: .2rem; }
+  .household li { font-size: .875rem; letter-spacing: -.025em; }
+}
