@@ -8,16 +8,15 @@
   <link rel="icon" href="art/ozarks.svg">
   <link rel="preload" href="fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script src="navigation.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap masthead">
       <a class="brand" href="index.html"><img src="art/ozarks.svg" width="44" height="44" alt="">Button Battery Safe Ozarks</a>
-      <button hidden aria-controls="navigation" aria-expanded="false">Menu</button>
       <nav id="navigation" aria-label="Main">
         <a href="prevention.html">Prevention</a>
+        <a href="activities.html">Activities &amp; Challenges</a>
         <a href="resources.html" aria-current="page">Resources</a>
         <a href="get-involved.html">Get involved</a>
         <a href="about.html">About</a>
@@ -31,18 +30,29 @@
       <a href="emergency.html">Emergency guidance</a>
       <a href="tel:18002221222"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3H4q-2 0-1 5 3 11 14 13 4 1 4-2v-4l-5-2-2 2q-4-2-5-5l2-2Z"/></svg> Poison Control</a>
     </div>
+    <a class="hotline" href="tel:+18004988666">Battery Ingestion Hotline: 800-498-8666</a>
   </aside>
   <main class="wrap resources" id="main">
     <div class="intro">
       <h1>Educational Resources</h1>
-      <p class="lead">Free materials are being prepared for families and community organizations.</p>
+      <p class="lead">Download free materials to share with families, schools and community groups.</p>
     </div>
     <ul class="library">
-      <li><strong>Safety flyer</strong><span>Download pending final review.</span></li>
-      <li><strong>Trifold brochure</strong><span>Download pending final review.</span></li>
-      <li><strong>Home safety checklist</strong><span>Download pending final review.</span></li>
-      <li><strong>Emergency information card</strong><span>Download pending final review.</span></li>
-      <li><strong>Awareness poster</strong><span>Download pending final review.</span></li>
+      <li class="flyer">
+        <strong>Safety flyer</strong>
+        <span>PDF · US Letter · 1 page</span>
+        <a class="button" href="downloads/safety-flyer.pdf" download aria-label="Download PDF of the safety flyer">Download PDF <span aria-hidden="true">↓</span></a>
+      </li>
+      <li class="flyer">
+        <strong>Home safety checklist</strong>
+        <span>Complete online to unlock the printable PDF.</span>
+        <a class="button" href="activities.html#household-checklist">Open checklist <span aria-hidden="true">→</span></a>
+      </li>
+      <li class="flyer">
+        <strong>Awareness poster template</strong>
+        <span>PDF · US Letter · 1 page</span>
+        <a class="button" href="downloads/safety-poster.pdf" download aria-label="Download awareness poster template PDF">Download PDF <span aria-hidden="true">↓</span></a>
+      </li>
     </ul>
     <section>
       <h2>Trusted resources</h2>
@@ -65,12 +75,13 @@
       </div>
       <nav aria-label="Footer">
         <a href="prevention.html">Prevention</a>
+        <a href="activities.html">Activities &amp; Challenges</a>
         <a href="resources.html">Trusted resources</a>
         <a href="get-involved.html">Get involved</a>
         <a href="about.html">About</a>
         <a href="privacy.html">Privacy policy</a>
       </nav>
-      <p class="note">Educational information only; not a substitute for medical care. Medical review pending.</p>
+      <p class="note">Educational information only; not a substitute for medical care.</p>
     </div>
   </footer>
 </body>

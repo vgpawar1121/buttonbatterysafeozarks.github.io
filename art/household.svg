@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="hatching" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6 6 0" stroke="#1a365d" stroke-width="1.3"/>
+    </pattern>
+  </defs>
+  <symbol id="camera" viewBox="0 0 240 200">
+    <g transform="rotate(-8 120 100)" fill="#fffdf9">
+      <rect x="32" y="58" width="184" height="110" rx="13" fill="url(#hatching)"/>
+      <rect x="45" y="43" width="31" height="14" rx="4" fill="#f3d498"/>
+      <path d="M92 56l9-23h49l12 23M171 55V44h19v11" fill="#e1e6e6"/>
+      <rect x="25" y="51" width="184" height="110" rx="13"/>
+      <path d="M25 80h184v65H25Z" fill="#d7e2e3"/>
+      <rect x="34" y="87" width="31" height="51" rx="6" fill="url(#hatching)"/>
+      <rect x="163" y="60" width="33" height="12" rx="2" fill="#f3d498"/>
+      <path d="M169 63v6m6-6v6m6-6v6m6-6v6M39 65h22"/>
+      <circle cx="122" cy="107" r="47"/>
+      <circle cx="122" cy="107" r="40" fill="url(#hatching)"/>
+      <circle cx="122" cy="107" r="34" fill="#fffdf9"/>
+      <circle cx="122" cy="107" r="27" fill="#95aebc"/>
+      <circle cx="122" cy="107" r="17" fill="#1a365d"/>
+      <circle cx="113" cy="98" r="7" fill="#fffdf9" stroke="none"/>
+      <path d="M136 121q-4 5-10 6" stroke="#fffdf9" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="toy" viewBox="0 0 240 200">
+    <g transform="rotate(6 120 100)" fill="#fffdf9">
+      <path d="M120 30V15M67 107 49 97 42 80m129 23 26 19-10 22" stroke-width="10"/>
+      <path d="M30 61q-8 20 12 20t10-22l-5 12-12-1Zm167 101q9-21-9-21t-11 21l6-11 10 2Z" fill="#f3d498"/>
+      <circle cx="120" cy="12" r="8" fill="#f3d498"/>
+      <rect x="64" y="46" width="112" height="30" rx="6" fill="#f3d498"/>
+      <rect x="78" y="26" width="84" height="66" rx="14" fill="#d7e7dd"/>
+      <rect x="88" y="37" width="64" height="32" rx="9"/>
+      <circle cx="106" cy="53" r="6" fill="#1a365d"/>
+      <circle cx="134" cy="53" r="6" fill="#1a365d"/>
+      <path d="M111 76q9 7 18 0M90 149v21h16v-21m29 0v21h16v-21"/>
+      <path d="M64 104h116v22H64Z" fill="#f3d498"/>
+      <rect x="79" y="94" width="82" height="61" rx="10" fill="#f3d498"/>
+      <rect x="89" y="104" width="62" height="40" rx="5"/>
+      <circle cx="105" cy="123" r="8" fill="#a64c66"/>
+      <path d="M123 117h19m-19 7h19m-19 7h19"/>
+      <path d="M72 184q0-18 23-18h15v18Zm58 0v-18h15q23 0 23 18Z" fill="#d7e7dd"/>
+    </g>
+  </symbol>
+  <symbol id="bathroom" viewBox="0 0 240 200">
+    <g transform="rotate(-7 120 100)" fill="#fffdf9">
+      <rect x="28" y="33" width="188" height="148" rx="22" fill="url(#hatching)"/>
+      <rect x="24" y="25" width="188" height="148" rx="22" fill="#e1e9e9"/>
+      <rect x="30" y="31" width="176" height="136" rx="17" fill="none" stroke-width="1.4"/>
+      <rect x="81" y="39" width="74" height="31" rx="5"/>
+      <text x="118" y="61" text-anchor="middle" font-family="monospace" font-size="18" fill="#1a365d" stroke="none">0.0 lb</text>
+      <g fill="#fffdf9">
+        <rect x="44" y="48" width="23" height="43" rx="10"/>
+        <rect x="169" y="48" width="23" height="43" rx="10"/>
+        <rect x="44" y="112" width="23" height="39" rx="10"/>
+        <rect x="169" y="112" width="23" height="39" rx="10"/>
+      </g>
+      <path d="M50 61v16m11-16v16m114-16v16m11-16v16M50 124v15m11-15v15m114-15v15m11-15v15" stroke-width="1.5"/>
+      <circle cx="118" cy="140" r="6" fill="#f3d498"/>
+      <path d="M90 110l22-23m-12 29 10-11" stroke="#fffdf9" stroke-width="4"/>
+    </g>
+  </symbol>
+</svg>
