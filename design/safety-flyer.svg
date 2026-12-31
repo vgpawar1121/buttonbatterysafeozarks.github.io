@@ -35,7 +35,7 @@
   <g id="background" inkscape:groupmode="layer" inkscape:label="01 — Background">
     <rect width="612" height="792" fill="#fff"/>
     <path stroke="#c58c35" stroke-width="1.3" d="M36 77H576"/>
-    <path stroke="#c4c8cc" stroke-width=".8" d="M36 231H576M36 425H576M345 248V407"/>
+    <path stroke="#c4c8cc" stroke-width=".8" d="M36 216H576M36 382H576M345 231V368"/>
   </g>
   <g id="branding" inkscape:groupmode="layer" inkscape:label="02 — Logo and branding">
     <g transform="translate(36 36) scale(.62)" fill="none" stroke="#1a365d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
@@ -44,14 +44,61 @@
       <path d="M4 32 17 21l13 12m-11 3 16-13 13 10M9 40q12-10 30-2m-24 6q12-9 27-3"/>
     </g>
     <text x="76" y="58" font-family="'Source Serif 4', Georgia, serif" font-size="19" font-weight="700" fill="#1a365d" letter-spacing="-.55">Button Battery Safe Ozarks</text>
-    <text x="575" y="56" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="600" letter-spacing="1.1" fill="#47596b">A GUIDE FOR FAMILIES</text>
+    <svg x="341" y="31" width="49" height="43" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" fill="#94c6aa" stroke="#1a365d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>A box turtle superhero waving hello in a cape and a mountain crest</title>
+  <g id="cape" fill="#a64c66">
+    <path d="M152 143C98 136 49 158 10 227q39-15 50 12c18-17 48-8 54 14l52-44Z"/>
+    <path d="M60 239q25-47 67-69M30 213q28-28 50-35" fill="none" stroke-width="3"/>
   </g>
-  <g id="headline" inkscape:groupmode="layer" inkscape:label="03 — Headline">
+  <g id="shell">
+    <ellipse cx="154" cy="196" rx="72" ry="79" fill="#508975"/>
+    <path d="M120 127l-4 35-30 18m30-18 15 35-21 29-24-8m24 8 7 35" fill="none"/>
+    <path d="M100 180l10-6 9 21-13 18-11-3zm-4-16 9-14-1 10z" fill="#f4c669" stroke="none"/>
+  </g>
+  <g id="boots">
+    <path d="M144 232l-13 39c-37 1-47 32-22 33h49l16-54zm51 16 16 56h45c22-1 21-27-13-33l-12-42Z"/>
+    <path d="M108 302q-2-11 8-16m6 16q0-8 7-11m121 12q2-11-8-16m-6 16q0-8-7-11" fill="none" stroke-width="3"/>
+  </g>
+  <path id="arm" d="M147 149c-38-8-69 19-65 48q4 19 38 25l7-23-17-9q6-14 31-11Z"/>
+  <g id="wave">
+    <path d="M222 155q30 11 48-18l28 17q-12 49-79 39Z"/>
+    <path d="M274 148c-23-16-29-40-15-42 5-1 9 3 16 9l-6-31c-2-15 14-19 18-5l6 20 5-30c3-15 20-12 18 3l-3 31 13-19c10-12 23-1 15 12l-15 28c-8 24-26 42-52 24Z"/>
+    <path d="M279 115q15 2 17 16m-22 11q11 10 25 8" fill="none" stroke-width="3"/>
+  </g>
+  <ellipse cx="182" cy="196" rx="64" ry="77" fill="#f6d58d"/>
+  <path d="M121 214q57 24 121 0m-107 31q41 18 94 0m-46-18v42" fill="none" stroke-width="3"/>
+  <path d="M134 209c-11 1-11 23-20 20-10-2-9-13-5-22-7 10-17 0-10-11 6-12 28-16 35 13Z"/>
+  <path d="M123 130q46 20 114-4l9 23q-66 35-125-1Z" fill="#a64c66"/>
+  <g id="crest">
+    <path d="M183 151q15 12 38 12c-1 34-12 47-38 58-25-11-37-25-38-58q19 0 38-12Z" fill="#fffdf9"/>
+    <path d="M151 188l18-16 20 19 12-12 13 10m-52 10q18 5 41 0" fill="none" stroke-width="3"/>
+    <circle cx="192" cy="173" r="5" fill="#f3bd59" stroke-width="2"/>
+  </g>
+  <g id="turtle-face">
+    <path d="M103 87C97 36 132 13 179 13c51 0 80 29 77 69 23 21-3 66-74 66-66 0-104-35-79-61Z"/>
+    <path d="M100 101q15-19 41 0 37-13 74-1 27-15 44 0c4 26-34 48-77 48-46 0-84-23-82-47Z" fill="#f9e6b0" stroke-width="2.5"/>
+    <path d="M130 48q9-10 21-6m51 1q12-4 21 5" fill="none" stroke-width="3"/>
+    <g fill="#1a365d" stroke="none">
+      <ellipse cx="144" cy="75" rx="11" ry="16"/><ellipse cx="212" cy="75" rx="11" ry="16"/>
+      <circle cx="171" cy="96" r="2.3"/><circle cx="185" cy="96" r="2.3"/>
+    </g>
+    <g fill="white" stroke="none"><circle cx="147" cy="69" r="4"/><circle cx="215" cy="69" r="4"/></g>
+    <path d="M141 111q38 24 74-1m-78 3 6-5m68-1 6 5" fill="none"/>
+    <g fill="#f3bd59" stroke-width="1.7">
+      <path d="M167 27q11-7 22 0l-11 12Z"/>
+      <ellipse cx="120" cy="78" rx="5" ry="8"/><circle cx="127" cy="91" r="3"/>
+      <ellipse cx="235" cy="78" rx="5" ry="8"/><circle cx="229" cy="91" r="3"/>
+    </g>
+  </g>
+</svg>
+<text x="575" y="56" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="600" letter-spacing="1.1" fill="#47596b">A GUIDE FOR FAMILIES</text>
+  </g>
+  <g id="headline" transform="translate(0 -9)" inkscape:groupmode="layer" inkscape:label="03 — Headline">
     <text font-family="'Source Serif 4', Georgia, serif" font-weight="600" font-size="50" letter-spacing="-1.65" fill="#1a365d"><tspan x="35" y="130">Small Batteries.</tspan><tspan x="35" y="178">Big Risks.</tspan></text>
     <text x="37" y="208" font-size="12.6">Even a used button battery can seriously injure a child.</text>
   </g>
   <g id="illustration" inkscape:groupmode="layer" inkscape:label="04 — Battery illustration">
-    <g transform="translate(478 155) rotate(-16)" stroke="#c58c35">
+    <g transform="translate(478 146) rotate(-16)" stroke="#c58c35">
       <ellipse rx="94" ry="55" fill="none" stroke-width="1" stroke-dasharray="3 4"/>
       <circle cx="-94" r="2.8" fill="#c58c35"/>
       <circle cx="94" r="2.8" fill="#c58c35"/>
@@ -74,8 +121,8 @@
     </g>
   </g>
   <g id="hazards" inkscape:groupmode="layer" inkscape:label="05 — Household hazards">
-    <text x="36" y="260" font-family="'Source Serif 4', Georgia, serif" font-size="21" font-weight="600" fill="#1a365d" letter-spacing="-.45">Where are they hiding?</text>
-    <g id="remote" transform="translate(83 300) rotate(21) scale(.27)" stroke="#1a365d" stroke-width="2.5" fill="#fbf7ee" stroke-linecap="round">
+    <text x="36" y="240" font-family="'Source Serif 4', Georgia, serif" font-size="21" font-weight="600" fill="#1a365d" letter-spacing="-.45">Where are they hiding?</text>
+    <g id="remote" transform="translate(83 278) rotate(21) scale(.27)" stroke="#1a365d" stroke-width="2.5" fill="#fbf7ee" stroke-linecap="round">
       <rect x="-31" y="-97" width="68" height="204" rx="15" fill="url(#hatch)"/>
       <rect x="-37" y="-103" width="68" height="204" rx="14"/>
       <rect x="-32" y="-98" width="58" height="193" rx="10" stroke-width="1.2"/>
@@ -90,7 +137,7 @@
         <use xlink:href="#row" y="71"/><use xlink:href="#row" y="84"/>
       </g>
     </g>
-    <g id="key" transform="translate(174 298) rotate(-25) scale(.343)" stroke="#1a365d" stroke-width="2.5" fill="#fbf7ee" stroke-linejoin="round">
+    <g id="key" transform="translate(174 276) rotate(-25) scale(.343)" stroke="#1a365d" stroke-width="2.5" fill="#fbf7ee" stroke-linejoin="round">
       <path d="M-34-44q0-20 16-20h38q18 0 20 20v77q0 18-24 32h-27q-23-12-23-30Z" fill="url(#hatch)"/>
       <path d="M-40-48q0-19 17-19h39q17 0 17 19v78q0 19-24 32h-25q-24-11-24-32Z"/>
       <rect x="-33" y="-60" width="59" height="95" rx="12" fill="#e1e6e6"/>
@@ -103,7 +150,7 @@
       <path d="M0 48c26 5 23 39-1 40-21 1-27-21-20-30" stroke="#af741c" stroke-width="6" fill="none"/>
       <path d="M0 48c26 5 23 39-1 40-21 1-27-21-20-30" stroke="#fbf7ee" stroke-width="1.4" fill="none"/>
     </g>
-    <g id="watch" transform="translate(270 300) rotate(14)" stroke="#1a365d" stroke-width="1.1" fill="#fffdf9" stroke-linejoin="round">
+    <g id="watch" transform="translate(270 278) rotate(14)" stroke="#1a365d" stroke-width="1.1" fill="#fffdf9" stroke-linejoin="round">
       <path d="M-9-12-7-28H7L9-12M-9 12-7 28H7L9 12" fill="#e1e6e6"/>
       <path d="M-7-19H7M-7 19H7M-7-23H7M-7 23H7" stroke-width=".6"/>
       <rect x="15" y="-2" width="3" height="4" rx=".6" fill="#c58c35"/>
@@ -112,46 +159,81 @@
       <path d="M-5-4 0 0 7-6" fill="none" stroke-width="1.5" stroke-linecap="round"/>
       <circle r="1.4" fill="#c58c35" stroke="none"/>
     </g>
-    <g font-size="11.5">
-      <text x="37" y="347">Remote controls</text>
-      <text x="37" y="366">Car key fobs</text>
-      <text x="37" y="385">Children’s toys</text>
-      <text x="37" y="404">Hearing aids</text>
-      <text x="172" y="347">Digital thermometers</text>
-      <text x="172" y="366">Watches and calculators</text>
-      <text x="172" y="385">Musical greeting cards</text>
-      <text x="172" y="404">Flameless candles</text>
+    <g transform="translate(83 342) scale(.32) translate(-120 -100)" fill="none" stroke="#1a365d" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#fffdf9" d="M30 46l77 21 79-19v115l-79 20-77-22Z"/>
+    <path d="M107 67v116M50 81l40 10m-40 4 31 8m-31 6 40 10"/>
+    <path d="M152 146c-44-36-13-61 0-39 13-28 46-12 0 39Z" fill="#f3d498"/>
+    <path d="M114 39V15l30-7v25m-30-8 30-7m54 71V58l13 8"/>
+    <g fill="#1a365d"><ellipse cx="107" cy="40" rx="7" ry="5"/><ellipse cx="137" cy="34" rx="7" ry="5"/><ellipse cx="191" cy="90" rx="7" ry="5"/></g>
+  </g><g transform="translate(174 342) scale(.32) translate(-120 -100)" fill="none" stroke="#1a365d" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(6 120 100)" fill="#fffdf9">
+      <path d="M120 30V15M67 107 49 97 42 80m129 23 26 19-10 22" stroke-width="10"/>
+      <path d="M30 61q-8 20 12 20t10-22l-5 12-12-1Zm167 101q9-21-9-21t-11 21l6-11 10 2Z" fill="#f3d498"/>
+      <circle cx="120" cy="12" r="8" fill="#f3d498"/>
+      <rect x="64" y="46" width="112" height="30" rx="6" fill="#f3d498"/>
+      <rect x="78" y="26" width="84" height="66" rx="14" fill="#d7e7dd"/>
+      <rect x="88" y="37" width="64" height="32" rx="9"/>
+      <circle cx="106" cy="53" r="6" fill="#1a365d"/>
+      <circle cx="134" cy="53" r="6" fill="#1a365d"/>
+      <path d="M111 76q9 7 18 0M90 149v21h16v-21m29 0v21h16v-21"/>
+      <path d="M64 104h116v22H64Z" fill="#f3d498"/>
+      <rect x="79" y="94" width="82" height="61" rx="10" fill="#f3d498"/>
+      <rect x="89" y="104" width="62" height="40" rx="5"/>
+      <circle cx="105" cy="123" r="8" fill="#a64c66"/>
+      <path d="M123 117h19m-19 7h19m-19 7h19"/>
+      <path d="M72 184q0-18 23-18h15v18Zm58 0v-18h15q23 0 23 18Z" fill="#d7e7dd"/>
     </g>
-  </g>
-  <g id="risk" inkscape:groupmode="layer" inkscape:label="06 — Risk information">
+  </g><g transform="translate(270 342) scale(.32) translate(-120 -100)" fill="none" stroke="#1a365d" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M67 73v91c0 24 106 24 106 0V73Z" fill="#fffdf9"/>
+    <ellipse cx="120" cy="73" rx="53" ry="15" fill="#e1e6e6"/>
+    <path fill="#f3d498" d="M112 73q-24-20 12-57c-5 24 30 37 4 57Z"/>
+    <path d="M80 98v56m8-51v35m-1-98-10-7m74 6 10-7m-47 136h12"/>
+  </g></g><g id="risk" inkscape:groupmode="layer" inkscape:label="06 — Risk information">
     <g font-family="'Source Serif 4', Georgia, serif" font-weight="600">
-      <text x="365" y="260" font-size="19" letter-spacing="-.4" fill="#1a365d">Why are they dangerous?</text>
-      <text x="364" y="317" font-size="48" letter-spacing="-1.4" fill="#741b47">2 hours</text>
+      <text x="365" y="240" font-size="19" letter-spacing="-.4" fill="#1a365d">Why are they dangerous?</text>
+      <text x="364" y="291" font-size="48" letter-spacing="-1.4" fill="#741b47">2 hours</text>
     </g>
-    <text font-size="12"><tspan x="366" y="347">A swallowed battery can get stuck</tspan>
-      <tspan x="366" y="366">in a child’s esophagus (food pipe)</tspan>
-      <tspan x="366" y="385">and cause life-threatening burns</tspan>
-      <tspan x="366" y="404">in as little as two hours.</tspan></text>
+    <text font-size="12"><tspan x="366" y="315">A swallowed battery can get stuck</tspan>
+      <tspan x="366" y="332">in a child’s esophagus (food pipe)</tspan>
+      <tspan x="366" y="349">and cause life-threatening burns</tspan>
+      <tspan x="366" y="366">in as little as two hours.</tspan></text>
   </g>
   <g id="prevention" inkscape:groupmode="layer" inkscape:label="07 — Prevention checklist">
-    <text x="36" y="456" font-family="'Source Serif 4', Georgia, serif" font-weight="600" font-size="23" letter-spacing="-.5" fill="#1a365d">How to protect your child</text>
-    <g font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#741b47">
-      <text x="37" y="483">01</text>
-      <text x="37" y="508">02</text>
-      <text x="37" y="533">03</text>
-      <text x="37" y="558">04</text>
-    </g>
-    <path d="M63 492H576M63 517H576M63 542H576" stroke="#d5d8dc" stroke-width=".55"/>
-    <g font-size="12.5">
-      <text x="63" y="483">Store spare batteries out of children’s reach.</text>
-      <text x="63" y="508">Check that battery compartments are securely closed.</text>
-      <text x="63" y="533">Keep devices with loose batteries away from children.</text>
-      <text x="63" y="558">Dispose of used button batteries safely.</text>
-    </g>
+    <text x="36" y="409" font-family="'Source Serif 4', Georgia, serif" font-weight="600" font-size="23" letter-spacing="-.5" fill="#1a365d">How to protect your child</text>
+    <text x="37" y="428" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="11" fill="#741b47">01</text>
+    <text x="61" y="428" font-size="10.7">Identify household items that contain button or coin batteries.</text>
+    <path d="M61 434H426" stroke="#d5d8dc" stroke-width=".6"/>
+    <text x="37" y="446" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="11" fill="#741b47">02</text>
+    <text x="61" y="446" font-size="10.7">Regularly check that battery compartments are</text>
+    <text x="61" y="459" font-size="10.7">intact and securely fastened.</text>
+    <path d="M61 465H426" stroke="#d5d8dc" stroke-width=".6"/>
+    <text x="37" y="477" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="11" fill="#741b47">03</text>
+    <text x="61" y="477" font-size="10.7">Keep spare batteries and unsecured battery-powered</text>
+    <text x="61" y="490" font-size="10.7">devices out of children's reach.</text>
+    <path d="M61 496H426" stroke="#d5d8dc" stroke-width=".6"/>
+    <text x="37" y="508" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="11" fill="#741b47">04</text>
+    <text x="61" y="508" font-size="10.7">Completely cover used batteries with two layers of</text>
+    <text x="61" y="521" font-size="10.7">nonconductive tape to help reduce the risk of injury if swallowed.</text>
+    <text x="61" y="534" font-size="10.7">Store them securely until recycling. Visit <tspan font-weight="700">Call2Recycle.org</tspan> to find</text>
+    <text x="61" y="547" font-size="10.7">a battery recycling location near you.</text>
+    <path d="M61 553H426" stroke="#d5d8dc" stroke-width=".6"/>
+    <text x="37" y="565" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="11" fill="#741b47">05</text>
+    <text x="61" y="565" font-size="10.7">Teach children that only adults should handle batteries and</text>
+    <text x="61" y="578" font-size="10.7">share safety information with other caregivers.</text>
   </g>
-  <g id="emergency" inkscape:groupmode="layer" inkscape:label="08 — Emergency guidance">
-    <rect x="36" y="582" width="540" height="140" fill="#fff5f2"/>
-    <path d="M36 583.5H576" stroke="#a5222b" stroke-width="3"/>
+  <g id="website" inkscape:groupmode="layer" inkscape:label="08 — Website QR code">
+  <a xlink:href="http://buttonbatterysafety.org/" aria-label="Visit Button Battery Safe Ozarks">
+    <g transform="translate(451 410) scale(3.0)">
+      <rect width="37" height="37" fill="white"/>
+      <path fill="black" d="M4 4h1v1h-1ZM5 4h1v1h-1ZM6 4h1v1h-1ZM7 4h1v1h-1ZM8 4h1v1h-1ZM9 4h1v1h-1ZM10 4h1v1h-1ZM13 4h1v1h-1ZM14 4h1v1h-1ZM16 4h1v1h-1ZM19 4h1v1h-1ZM21 4h1v1h-1ZM22 4h1v1h-1ZM26 4h1v1h-1ZM27 4h1v1h-1ZM28 4h1v1h-1ZM29 4h1v1h-1ZM30 4h1v1h-1ZM31 4h1v1h-1ZM32 4h1v1h-1ZM4 5h1v1h-1ZM10 5h1v1h-1ZM12 5h1v1h-1ZM16 5h1v1h-1ZM20 5h1v1h-1ZM23 5h1v1h-1ZM24 5h1v1h-1ZM26 5h1v1h-1ZM32 5h1v1h-1ZM4 6h1v1h-1ZM6 6h1v1h-1ZM7 6h1v1h-1ZM8 6h1v1h-1ZM10 6h1v1h-1ZM13 6h1v1h-1ZM14 6h1v1h-1ZM15 6h1v1h-1ZM20 6h1v1h-1ZM22 6h1v1h-1ZM24 6h1v1h-1ZM26 6h1v1h-1ZM28 6h1v1h-1ZM29 6h1v1h-1ZM30 6h1v1h-1ZM32 6h1v1h-1ZM4 7h1v1h-1ZM6 7h1v1h-1ZM7 7h1v1h-1ZM8 7h1v1h-1ZM10 7h1v1h-1ZM12 7h1v1h-1ZM18 7h1v1h-1ZM19 7h1v1h-1ZM21 7h1v1h-1ZM23 7h1v1h-1ZM26 7h1v1h-1ZM28 7h1v1h-1ZM29 7h1v1h-1ZM30 7h1v1h-1ZM32 7h1v1h-1ZM4 8h1v1h-1ZM6 8h1v1h-1ZM7 8h1v1h-1ZM8 8h1v1h-1ZM10 8h1v1h-1ZM12 8h1v1h-1ZM13 8h1v1h-1ZM18 8h1v1h-1ZM20 8h1v1h-1ZM22 8h1v1h-1ZM23 8h1v1h-1ZM26 8h1v1h-1ZM28 8h1v1h-1ZM29 8h1v1h-1ZM30 8h1v1h-1ZM32 8h1v1h-1ZM4 9h1v1h-1ZM10 9h1v1h-1ZM18 9h1v1h-1ZM19 9h1v1h-1ZM26 9h1v1h-1ZM32 9h1v1h-1ZM4 10h1v1h-1ZM5 10h1v1h-1ZM6 10h1v1h-1ZM7 10h1v1h-1ZM8 10h1v1h-1ZM9 10h1v1h-1ZM10 10h1v1h-1ZM12 10h1v1h-1ZM14 10h1v1h-1ZM16 10h1v1h-1ZM18 10h1v1h-1ZM20 10h1v1h-1ZM22 10h1v1h-1ZM24 10h1v1h-1ZM26 10h1v1h-1ZM27 10h1v1h-1ZM28 10h1v1h-1ZM29 10h1v1h-1ZM30 10h1v1h-1ZM31 10h1v1h-1ZM32 10h1v1h-1ZM12 11h1v1h-1ZM14 11h1v1h-1ZM15 11h1v1h-1ZM16 11h1v1h-1ZM17 11h1v1h-1ZM19 11h1v1h-1ZM23 11h1v1h-1ZM5 12h1v1h-1ZM7 12h1v1h-1ZM8 12h1v1h-1ZM9 12h1v1h-1ZM10 12h1v1h-1ZM12 12h1v1h-1ZM15 12h1v1h-1ZM18 12h1v1h-1ZM19 12h1v1h-1ZM20 12h1v1h-1ZM21 12h1v1h-1ZM23 12h1v1h-1ZM25 12h1v1h-1ZM26 12h1v1h-1ZM28 12h1v1h-1ZM29 12h1v1h-1ZM31 12h1v1h-1ZM4 13h1v1h-1ZM6 13h1v1h-1ZM8 13h1v1h-1ZM11 13h1v1h-1ZM12 13h1v1h-1ZM13 13h1v1h-1ZM16 13h1v1h-1ZM17 13h1v1h-1ZM19 13h1v1h-1ZM20 13h1v1h-1ZM21 13h1v1h-1ZM23 13h1v1h-1ZM24 13h1v1h-1ZM27 13h1v1h-1ZM28 13h1v1h-1ZM29 13h1v1h-1ZM30 13h1v1h-1ZM31 13h1v1h-1ZM6 14h1v1h-1ZM9 14h1v1h-1ZM10 14h1v1h-1ZM11 14h1v1h-1ZM12 14h1v1h-1ZM16 14h1v1h-1ZM17 14h1v1h-1ZM26 14h1v1h-1ZM28 14h1v1h-1ZM29 14h1v1h-1ZM30 14h1v1h-1ZM4 15h1v1h-1ZM6 15h1v1h-1ZM7 15h1v1h-1ZM9 15h1v1h-1ZM11 15h1v1h-1ZM12 15h1v1h-1ZM13 15h1v1h-1ZM14 15h1v1h-1ZM16 15h1v1h-1ZM17 15h1v1h-1ZM19 15h1v1h-1ZM20 15h1v1h-1ZM21 15h1v1h-1ZM25 15h1v1h-1ZM27 15h1v1h-1ZM28 15h1v1h-1ZM29 15h1v1h-1ZM32 15h1v1h-1ZM7 16h1v1h-1ZM8 16h1v1h-1ZM9 16h1v1h-1ZM10 16h1v1h-1ZM17 16h1v1h-1ZM25 16h1v1h-1ZM26 16h1v1h-1ZM27 16h1v1h-1ZM31 16h1v1h-1ZM6 17h1v1h-1ZM8 17h1v1h-1ZM15 17h1v1h-1ZM20 17h1v1h-1ZM22 17h1v1h-1ZM26 17h1v1h-1ZM28 17h1v1h-1ZM30 17h1v1h-1ZM32 17h1v1h-1ZM5 18h1v1h-1ZM7 18h1v1h-1ZM8 18h1v1h-1ZM9 18h1v1h-1ZM10 18h1v1h-1ZM12 18h1v1h-1ZM14 18h1v1h-1ZM16 18h1v1h-1ZM20 18h1v1h-1ZM21 18h1v1h-1ZM22 18h1v1h-1ZM23 18h1v1h-1ZM24 18h1v1h-1ZM26 18h1v1h-1ZM29 18h1v1h-1ZM32 18h1v1h-1ZM5 19h1v1h-1ZM7 19h1v1h-1ZM12 19h1v1h-1ZM13 19h1v1h-1ZM14 19h1v1h-1ZM17 19h1v1h-1ZM19 19h1v1h-1ZM22 19h1v1h-1ZM29 19h1v1h-1ZM30 19h1v1h-1ZM32 19h1v1h-1ZM6 20h1v1h-1ZM9 20h1v1h-1ZM10 20h1v1h-1ZM11 20h1v1h-1ZM12 20h1v1h-1ZM13 20h1v1h-1ZM15 20h1v1h-1ZM27 20h1v1h-1ZM29 20h1v1h-1ZM4 21h1v1h-1ZM5 21h1v1h-1ZM6 21h1v1h-1ZM7 21h1v1h-1ZM9 21h1v1h-1ZM13 21h1v1h-1ZM15 21h1v1h-1ZM16 21h1v1h-1ZM17 21h1v1h-1ZM22 21h1v1h-1ZM23 21h1v1h-1ZM24 21h1v1h-1ZM28 21h1v1h-1ZM4 22h1v1h-1ZM5 22h1v1h-1ZM6 22h1v1h-1ZM8 22h1v1h-1ZM10 22h1v1h-1ZM11 22h1v1h-1ZM12 22h1v1h-1ZM14 22h1v1h-1ZM15 22h1v1h-1ZM17 22h1v1h-1ZM18 22h1v1h-1ZM20 22h1v1h-1ZM23 22h1v1h-1ZM24 22h1v1h-1ZM29 22h1v1h-1ZM32 22h1v1h-1ZM4 23h1v1h-1ZM5 23h1v1h-1ZM6 23h1v1h-1ZM7 23h1v1h-1ZM8 23h1v1h-1ZM13 23h1v1h-1ZM14 23h1v1h-1ZM19 23h1v1h-1ZM20 23h1v1h-1ZM22 23h1v1h-1ZM23 23h1v1h-1ZM25 23h1v1h-1ZM26 23h1v1h-1ZM28 23h1v1h-1ZM30 23h1v1h-1ZM31 23h1v1h-1ZM32 23h1v1h-1ZM4 24h1v1h-1ZM5 24h1v1h-1ZM10 24h1v1h-1ZM11 24h1v1h-1ZM12 24h1v1h-1ZM13 24h1v1h-1ZM15 24h1v1h-1ZM16 24h1v1h-1ZM18 24h1v1h-1ZM21 24h1v1h-1ZM23 24h1v1h-1ZM24 24h1v1h-1ZM25 24h1v1h-1ZM26 24h1v1h-1ZM27 24h1v1h-1ZM28 24h1v1h-1ZM30 24h1v1h-1ZM12 25h1v1h-1ZM13 25h1v1h-1ZM16 25h1v1h-1ZM17 25h1v1h-1ZM18 25h1v1h-1ZM19 25h1v1h-1ZM22 25h1v1h-1ZM23 25h1v1h-1ZM24 25h1v1h-1ZM28 25h1v1h-1ZM29 25h1v1h-1ZM30 25h1v1h-1ZM31 25h1v1h-1ZM4 26h1v1h-1ZM5 26h1v1h-1ZM6 26h1v1h-1ZM7 26h1v1h-1ZM8 26h1v1h-1ZM9 26h1v1h-1ZM10 26h1v1h-1ZM13 26h1v1h-1ZM14 26h1v1h-1ZM16 26h1v1h-1ZM19 26h1v1h-1ZM20 26h1v1h-1ZM23 26h1v1h-1ZM24 26h1v1h-1ZM26 26h1v1h-1ZM28 26h1v1h-1ZM30 26h1v1h-1ZM4 27h1v1h-1ZM10 27h1v1h-1ZM12 27h1v1h-1ZM14 27h1v1h-1ZM16 27h1v1h-1ZM17 27h1v1h-1ZM20 27h1v1h-1ZM21 27h1v1h-1ZM23 27h1v1h-1ZM24 27h1v1h-1ZM28 27h1v1h-1ZM29 27h1v1h-1ZM32 27h1v1h-1ZM4 28h1v1h-1ZM6 28h1v1h-1ZM7 28h1v1h-1ZM8 28h1v1h-1ZM10 28h1v1h-1ZM12 28h1v1h-1ZM13 28h1v1h-1ZM14 28h1v1h-1ZM17 28h1v1h-1ZM19 28h1v1h-1ZM20 28h1v1h-1ZM22 28h1v1h-1ZM23 28h1v1h-1ZM24 28h1v1h-1ZM25 28h1v1h-1ZM26 28h1v1h-1ZM27 28h1v1h-1ZM28 28h1v1h-1ZM32 28h1v1h-1ZM4 29h1v1h-1ZM6 29h1v1h-1ZM7 29h1v1h-1ZM8 29h1v1h-1ZM10 29h1v1h-1ZM12 29h1v1h-1ZM13 29h1v1h-1ZM16 29h1v1h-1ZM17 29h1v1h-1ZM18 29h1v1h-1ZM22 29h1v1h-1ZM23 29h1v1h-1ZM25 29h1v1h-1ZM27 29h1v1h-1ZM29 29h1v1h-1ZM31 29h1v1h-1ZM4 30h1v1h-1ZM6 30h1v1h-1ZM7 30h1v1h-1ZM8 30h1v1h-1ZM10 30h1v1h-1ZM15 30h1v1h-1ZM19 30h1v1h-1ZM21 30h1v1h-1ZM22 30h1v1h-1ZM23 30h1v1h-1ZM25 30h1v1h-1ZM28 30h1v1h-1ZM31 30h1v1h-1ZM32 30h1v1h-1ZM4 31h1v1h-1ZM10 31h1v1h-1ZM12 31h1v1h-1ZM13 31h1v1h-1ZM14 31h1v1h-1ZM15 31h1v1h-1ZM16 31h1v1h-1ZM17 31h1v1h-1ZM19 31h1v1h-1ZM22 31h1v1h-1ZM23 31h1v1h-1ZM25 31h1v1h-1ZM26 31h1v1h-1ZM28 31h1v1h-1ZM29 31h1v1h-1ZM30 31h1v1h-1ZM32 31h1v1h-1ZM4 32h1v1h-1ZM5 32h1v1h-1ZM6 32h1v1h-1ZM7 32h1v1h-1ZM8 32h1v1h-1ZM9 32h1v1h-1ZM10 32h1v1h-1ZM13 32h1v1h-1ZM18 32h1v1h-1ZM23 32h1v1h-1ZM24 32h1v1h-1ZM27 32h1v1h-1ZM28 32h1v1h-1ZM29 32h1v1h-1Z"/>
+    </g>
+    <text x="506.5" y="534" font-weight="700" font-size="11" text-anchor="middle" fill="#1a365d">Scan to learn more</text>
+    <text x="506.5" y="549" text-anchor="middle" font-weight="600" font-size="10" fill="#741b47">buttonbatterysafety.org</text>
+  </a>
+</g>
+<g id="emergency" inkscape:groupmode="layer" inkscape:label="09 — Emergency guidance">
+    <rect x="36" y="591" width="540" height="131" fill="#fff5f2"/>
+    <path d="M36 592.5H576" stroke="#a5222b" stroke-width="3"/>
     <text x="51" y="613" font-family="'Source Serif 4', Georgia, serif" font-weight="700" font-size="20.5" letter-spacing="-.35" fill="#971e26">Think your child swallowed a battery?</text>
     <text x="52" y="635" font-weight="700" font-size="13">Go to the emergency room immediately.</text>
     <text x="52" y="653" font-size="12">Do not wait for symptoms or try to make your child vomit.</text>
@@ -167,10 +249,10 @@
       </a>
     </g>
   </g>
-  <g id="footer" inkscape:groupmode="layer" inkscape:label="09 — Sources and footer" font-size="9.2" fill="#465567">
+  <g id="footer" inkscape:groupmode="layer" inkscape:label="10 — Sources and footer" font-size="9.2" fill="#465567">
     <text x="36" y="747">Sources: AAP · Poison Control · CPSC</text>
-    <a xlink:href="https://vgpawar1121.github.io/buttonbatterysafeozarks.github.io/">
-      <text x="575" y="747" text-anchor="end" font-weight="600" fill="#1a365d">vgpawar1121.github.io/buttonbatterysafeozarks.github.io/</text>
+    <a xlink:href="http://buttonbatterysafety.org/">
+      <text x="575" y="747" text-anchor="end" font-weight="600" fill="#1a365d">buttonbatterysafety.org</text>
     </a>
   </g>
 </svg>

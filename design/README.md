@@ -1,6 +1,6 @@
 # Editing the safety flyer
 
-Open `safety-flyer.svg` in Inkscape. Save changes as **Inkscape SVG** to keep the nine named layers and editable type. The artwork is included in the file.
+Open `safety-flyer.svg` in Inkscape. Save changes as **Inkscape SVG** to keep the ten named layers and editable type. The artwork is included in the file.
 
 ## Fonts
 
@@ -21,7 +21,7 @@ python design/export_flyer.py
 
 The script replaces `downloads/safety-flyer.pdf` using the bundled font weights. If you add another weight or font, update the script's font list. For a manual export, use **Save a Copy** in Inkscape, select PDF, export the page and embed the fonts. Check that links survive the export.
 
-Review the one-page PDF at actual size and in grayscale. Check both phone numbers, their link targets and the website URL. Test **Download PDF** under Educational Resources before sharing an update. Keep the SVG and PDF together in the same change.
+Review the one-page PDF at actual size and in grayscale. Check both phone numbers, their link targets and the website URL. Scan the QR code in the exported PDF. If the destination changes, regenerate the QR artwork and update both website links. Test **Download PDF** under Educational Resources before sharing an update. Keep the SVG and PDF together in the same change.
 
 ## Challenge printables
 
