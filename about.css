@@ -1,0 +1,71 @@
+/* Full-width mission band with the same reading width as the story. */
+main.about { max-width: none; }
+.about .wrap { max-width: 68rem; }
+.story-intro, .story, .shared-purpose, .about-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(28%, 258px);
+  gap: 2rem 7%;
+  align-items: start;
+}
+.story-intro { align-items: center; padding-bottom: calc(var(--space) * .7); }
+.story-intro img { justify-self: center; width: min(100%, 9.75rem); height: auto; }
+.story-intro .lead { max-width: 48ch; margin-top: 1.1rem; }
+.story { border-top: 1px solid var(--rule); padding-block: calc(var(--space) * .7); }
+.story p { line-height: 1.75; }
+.story figure { padding: 0; border: none; text-align: left; }
+.story img { display: block; width: 100%; height: auto; }
+.story figcaption { padding-top: .8rem; border-top: 3px solid var(--gold); }
+.story figcaption span { display: block; margin-top: .4rem; font: 500 .94rem/1.4 Inter, Arial, sans-serif; color: var(--slate); letter-spacing: normal; }
+.shared-purpose, .about-split { grid-template-columns: 1fr 1.65fr; }
+.shared-purpose { padding-bottom: var(--space); }
+.shared-purpose > p {
+  border-left: 3px solid var(--gold);
+  padding-left: 1.3rem;
+  font: 550 clamp(1.6rem, 2.2vw, 2rem)/1.28 var(--serif);
+  color: var(--wine);
+  letter-spacing: -.025em;
+}
+.mission { background: var(--navy); color: var(--white); border: none; }
+.mission h2 { color: var(--paper); }
+.mission .label { color: #f3d498; }
+.about .label + h2 { margin-top: .65rem; }
+.approach { border: 0; }
+.approach h2 { max-width: 25ch; text-wrap: pretty; }
+.approach ol { margin-top: 2.5rem; padding: 0; list-style: none; counter-reset: principle; }
+.approach li {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr 1.65fr;
+  gap: 1.5rem;
+  border-top: 1px solid var(--rule);
+  padding-block: 1.55rem;
+  counter-increment: principle;
+}
+.approach li::before { content: counter(principle, decimal-leading-zero); font: 600 1rem/1.8 "IBM Plex Mono", monospace; color: var(--wine); }
+.approach li:last-child { padding-bottom: 0; }
+.approach h3, .values dt { font: 600 clamp(1.35rem, 2vw, 1.7rem)/1.2 var(--serif); color: var(--navy); letter-spacing: -.025em; }
+.approach p, .values dl { margin: 0; }
+.values dt { color: var(--wine); }
+.values dd { margin: .45rem 0 0; }
+.values dd + dt { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.county .stats { gap: 1.5rem; }
+.county .note { max-width: 95ch; }
+.together { text-align: center; }
+.together p { margin: 1.35rem auto 0; }
+.together .actions { justify-content: center; }
+
+@media (max-width: 48rem) {
+  .about-split, .shared-purpose { grid-template-columns: 1fr; gap: 1.5rem; }
+  .approach li { grid-template-columns: 2rem 1fr; gap: .6rem .8rem; }
+  .approach li p { grid-column: 2; }
+  .story-intro { grid-template-columns: 1fr 5rem; row-gap: 1rem; }
+  .story-intro > div { display: contents; }
+  .story-intro img { grid-area: 1 / 2; }
+  .story-intro .lead { grid-column: 1 / -1; margin: 0; }
+}
+@media (max-width: 40rem) {
+  .story { grid-template-columns: 1fr; }
+  .story figure { display: block; width: min(100%, 14rem); justify-self: center; }
+  .story-intro { grid-template-columns: 1fr 3.8rem; }
+  .story-intro h1 { font-size: clamp(2.35rem, 11vw, 3rem); }
+  .county .stats { gap: 1.2rem; }
+}

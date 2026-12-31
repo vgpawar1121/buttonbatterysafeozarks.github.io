@@ -26,9 +26,9 @@ Inspired by physician-mentored research on AI-generated medical information abou
 | Safety & Prevention | Household hazards and practical prevention strategies |
 | Activities & Challenges | Nine family and classroom activities, a picture game, a quiz and a printable certificate |
 | Emergency Guidance | Recognition and emergency response information |
-| Educational Resources | Downloadable flyers, brochures, and safety materials |
+| Educational Resources | Safety flyer, interactive home checklist, poster template and trusted sources |
 | Get Involved | Community outreach and partnership opportunities |
-| About & Our Impact | Project background, mission, and local exposure data |
+| Our Story | Founder, mission, values and Greene County exposure data |
 
 ## Why It Matters
 
@@ -55,10 +55,9 @@ Reported exposures are not necessarily confirmed ingestions and may not capture 
 ## Educational Materials
 
 - Button battery safety flyer
-- Trifold educational brochure
 - Home safety checklist
-- Emergency information card
-- Community awareness materials
+- Awareness poster template
+- Classroom safety checklist and coloring sheet
 
 ## Community Outreach
 
@@ -87,10 +86,6 @@ Our initiative seeks to collaborate with:
 - Emergency information and contact links
 - Community partnership opportunities
 - Local public health statistics
-
-## Project Status
-
-Currently in development. Medical content and educational materials are subject to final verification and physician review before publication.
 
 ## Medical Disclaimer
 

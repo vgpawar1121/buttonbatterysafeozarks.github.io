@@ -1,15 +1,16 @@
 Local preview
 Run python -m http.server 8000 --bind 127.0.0.1 in the project folder.
+For video seeking, install the optional preview tool with python -m pip install RangeHTTPServer
+and use python -m RangeHTTPServer 8000 --bind 127.0.0.1 instead of the command above.
 Open http://127.0.0.1:8000/ so the browser can load the shared SVG artwork.
 No build step is required.
 
 GitHub Pages
-Keep the HTML, CSS and JavaScript files, art/, fonts/, vendor/, downloads/ and design/champion.svg together at the site root.
+Keep the HTML, CSS and JavaScript files, art/, fonts/, video/, vendor/, downloads/ and design/champion.svg together at the site root.
 See design/README.md for editing and exporting the safety flyer.
 Include the font licenses with the locally hosted Google Fonts files.
 Keep README.md and retain .nojekyll if present.
 
-Before publication
-Verify medical content and local data. Add a Reese photo only with permission.
-Add PDFs and download links after review. Keep the form and analytics disabled
-pending provider and privacy review.
+Publication notes
+Preserve the CNAME file on main when deploying to GitHub Pages.
+Add a Reese photo only with permission. Keep the inquiry form and analytics disabled.

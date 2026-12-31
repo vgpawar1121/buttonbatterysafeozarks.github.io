@@ -45,6 +45,6 @@
     <path stroke="#1a365d" stroke-width="2" d="M38 688H574"/>
     <text x="38" y="712" font-weight="700" fill="#741b47">Suspect a swallowed battery? Get emergency medical care immediately.</text>
     <text x="38" y="735">Do not wait for symptoms. US Poison Control: 1-800-222-1222</text>
-    <text x="38" y="754" font-size="10.5">Educational information only. Medical review pending.</text>
+    <text x="38" y="754" font-size="10.5">Educational information only.</text>
   </g>
 </svg>
