@@ -11,7 +11,6 @@ See design/README.md for editing and exporting the safety flyer.
 Include the font licenses with the locally hosted Google Fonts files.
 Keep README.md and retain .nojekyll if present.
 
-Before publication
-Verify medical content and local data. Add a Reese photo only with permission.
-Add PDFs and download links after review. Keep the form and analytics disabled
-pending provider and privacy review.
+Publication notes
+Preserve the CNAME file on main when deploying to GitHub Pages.
+Add a Reese photo only with permission. Keep the inquiry form and analytics disabled.
